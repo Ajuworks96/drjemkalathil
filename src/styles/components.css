@@ -3545,6 +3545,30 @@
 .publication-cta-wrap {
   display: flex;
   align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.publication-opinion-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 20px;
+  background: rgba(34, 197, 94, 0.1);
+  border: 1px solid rgba(34, 197, 94, 0.45);
+  color: #86efac;
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.publication-opinion-whatsapp:hover {
+  background: rgba(34, 197, 94, 0.2);
+  border-color: #22c55e;
+  color: #ffffff;
+  transform: translateY(-2px);
 }
 
 .publication-opinion-trigger {
@@ -4036,6 +4060,9 @@
   .stage-doctor-cutout-wrap {
     position: absolute;
     inset: 0;
+    left: 0;
+    right: 0;
+    transform: none;
     width: 100%;
     max-width: 270px;
     margin: 0 auto;
@@ -4050,11 +4077,12 @@
   }
 
   .stage-doctor-img {
-    width: 100%;
-    height: 100%;
-    max-height: 310px;
-    object-fit: cover;
-    object-position: top center;
+    width: auto;
+    max-width: 100%;
+    height: 96%;
+    max-height: 300px;
+    object-fit: contain;
+    object-position: bottom center;
     filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.8)) drop-shadow(0 0 20px rgba(200, 169, 106, 0.2));
     display: block;
     transform: none;
@@ -7927,6 +7955,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 20%;
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -8038,6 +8067,7 @@
   height: 44px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center 14%;
   border: 1.5px solid rgba(200, 169, 106, 0.45);
 }
 
@@ -8123,6 +8153,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 18%;
   transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -8690,6 +8721,7 @@
   height: 50px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center 14%;
   border: 1.5px solid rgba(200, 169, 106, 0.45);
 }
 
@@ -8730,6 +8762,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 20%;
   display: block;
 }
 
@@ -8918,6 +8951,7 @@
   height: 74px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center 14%;
   border: 2px solid rgba(200, 169, 106, 0.45);
   flex-shrink: 0;
 }
@@ -9499,6 +9533,7 @@ textarea {
   width: 100%;
   height: 140px;
   object-fit: cover;
+  object-position: center 18%;
   display: block;
   transition: transform 0.3s ease;
 }
@@ -9697,6 +9732,7 @@ textarea {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 18%;
   transition: transform 0.4s ease;
   display: block;
 }
@@ -10574,4 +10610,110 @@ textarea {
   line-height: 1.45 !important;
   word-break: break-word !important;
   overflow-wrap: break-word !important;
+}
+
+/* ==========================================================================
+   PORTRAIT & FACE-PRESERVING IMAGE FRAMING SAFEGUARDS
+   Prevents vertical portraits (especially Dr. Jem Kalathil) from having faces
+   or heads cropped across cards, stage thumbs, hero banners, and avatars.
+   ========================================================================== */
+
+/* General clinical photography top-weighted framing */
+.subpage-hero-visual-img,
+.interstitial-img,
+.clinical-hero-banner-img,
+.atmospheric-banner-img,
+.protocol-banner-img,
+.campus-feature-img {
+  object-position: center 22%;
+}
+
+/* Circular avatars: head/eyes centered cleanly in 1:1 circle */
+.author-avatar-circle,
+.byline-avatar,
+.signature-avatar {
+  object-fit: cover !important;
+  object-position: center 14% !important;
+}
+
+/* Portrait photos placed in landscape Gallery, Article cards & Hero frames:
+   Match studio dark charcoal backdrop (#0f0e14) and preserve full head-to-chest portrait */
+.gallery-card-image-wrap:has(img[src*="dr_jem_kalathil"]),
+.article-card-media-wrapper:has(img[src*="dr_jem_kalathil"]),
+.featured-media-col:has(img[src*="dr_jem_kalathil"]),
+.article-featured-hero-frame:has(img[src*="dr_jem_kalathil"]),
+.stage-media-thumb:has(img[src*="dr_jem_kalathil"]) {
+  background: linear-gradient(180deg, #0d0c12 0%, #111016 38%, #0d0c12 100%) !important;
+}
+
+.gallery-card-img[src*="dr_jem_kalathil"],
+.article-card-thumb[src*="dr_jem_kalathil"],
+.featured-post-img[src*="dr_jem_kalathil"],
+.article-featured-hero-img[src*="dr_jem_kalathil"] {
+  object-fit: contain !important;
+  object-position: center top !important;
+  background: transparent !important;
+}
+
+/* Patient Journey Stage 4 thumb: 1:1 desktop portrait card, contain on wider mobile layout */
+.stage-thumb-img[src*="dr_jem_kalathil"] {
+  height: 225px;
+  object-fit: cover !important;
+  object-position: center 12% !important;
+  background: #0d0c12;
+}
+
+@media (max-width: 992px) {
+  .stage-thumb-img[src*="dr_jem_kalathil"] {
+    height: 250px;
+    object-fit: contain !important;
+    object-position: center top !important;
+    background: transparent !important;
+  }
+}
+
+/* Article Loading & Not Found States (Dark Obsidian) */
+.article-reader-loading,
+.article-reader-not-found {
+  min-height: 62vh;
+  background: linear-gradient(180deg, #0a0a0a 0%, #111111 100%);
+  color: #f0ede6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 64px 24px;
+}
+
+.article-reader-not-found h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.article-reader-not-found p,
+.article-reader-loading p {
+  color: #e8e4dc;
+  margin-bottom: 24px;
+}
+
+.return-articles-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border: 1px solid #c8a96a;
+  color: #c8a96a;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.return-articles-btn:hover {
+  background: #c8a96a;
+  color: #0a0a0a;
 }
