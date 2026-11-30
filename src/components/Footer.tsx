@@ -39,7 +39,7 @@ export const Footer: React.FC<FooterProps> = ({ onRequestSecondOpinion }) => {
               <span className="pub-social-title">Follow &amp; Connect:</span>
               <div className="pub-social-list">
                 <a
-                  href={siteSettings.instagramUrl || 'https://www.instagram.com/drjemkalathil'}
+                  href={siteSettings.instagramUrl || 'https://www.instagram.com/dr.jemkalathil/'}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="pub-social-link"
@@ -69,7 +69,7 @@ export const Footer: React.FC<FooterProps> = ({ onRequestSecondOpinion }) => {
                 </a>
 
                 <a
-                  href={siteSettings.youtubeUrl || 'https://www.youtube.com/@drjemkalathil'}
+                  href={siteSettings.youtubeUrl || 'https://www.youtube.com/@Dr.JemKalathil'}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="pub-social-link"

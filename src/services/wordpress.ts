@@ -884,9 +884,9 @@ export const DEFAULT_SITE_SETTINGS: SiteSettingsData = {
   consultationEmail: 'surgical.oncology@asterhospital.com',
   clinicAddress: 'Aster Medcity, Cheranallur, Kochi, Kerala 682027, India',
   opdSchedule: 'Monday – Saturday, 09:00 AM – 04:00 PM IST',
-  instagramUrl: 'https://www.instagram.com/drjemkalathil',
+  instagramUrl: 'https://www.instagram.com/dr.jemkalathil/',
   facebookUrl: 'https://www.facebook.com/drjemkalathil',
-  youtubeUrl: 'https://www.youtube.com/@drjemkalathil',
+  youtubeUrl: 'https://www.youtube.com/@Dr.JemKalathil',
 };
 
 /**
@@ -1004,6 +1004,11 @@ export async function fetchSiteSettings(): Promise<SiteSettingsData> {
   }
 
   const acf = page.acf;
+  const pickSocialUrl = (val: unknown, fallback: string): string => {
+    if (typeof val !== 'string') return fallback;
+    const trimmed = val.trim();
+    return /^https?:\/\/[^/]+\/[^/]+/.test(trimmed) ? trimmed : fallback;
+  };
   return {
     doctorName: acf.doctor_name || DEFAULT_SITE_SETTINGS.doctorName,
     doctorCredentials: 'MS, FRCS (Edin)',
@@ -1014,9 +1019,9 @@ export async function fetchSiteSettings(): Promise<SiteSettingsData> {
     consultationEmail: acf.consultation_email || DEFAULT_SITE_SETTINGS.consultationEmail,
     clinicAddress: acf.clinic_address || DEFAULT_SITE_SETTINGS.clinicAddress,
     opdSchedule: acf.opd_schedule || DEFAULT_SITE_SETTINGS.opdSchedule,
-    instagramUrl: acf.instagram_url || DEFAULT_SITE_SETTINGS.instagramUrl,
-    facebookUrl: acf.facebook_url || DEFAULT_SITE_SETTINGS.facebookUrl,
-    youtubeUrl: acf.youtube_url || DEFAULT_SITE_SETTINGS.youtubeUrl,
+    instagramUrl: pickSocialUrl(acf.instagram_url, DEFAULT_SITE_SETTINGS.instagramUrl!),
+    facebookUrl: pickSocialUrl(acf.facebook_url, DEFAULT_SITE_SETTINGS.facebookUrl!),
+    youtubeUrl: pickSocialUrl(acf.youtube_url, DEFAULT_SITE_SETTINGS.youtubeUrl!),
   };
 }
 
