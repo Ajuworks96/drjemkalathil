@@ -554,7 +554,7 @@ export async function fetchWordpressPostBySlug(slug: string): Promise<WPPost | n
 export interface GalleryItem {
   id: string;
   title: string;
-  category: 'all' | 'consultations' | 'surgical' | 'campus' | 'leadership';
+  category: 'all' | 'consultations' | 'surgical' | 'campus' | 'leadership' | 'events';
   categoryLabel: string;
   imageSrc: string;
   imageAlt: string;
@@ -562,6 +562,96 @@ export interface GalleryItem {
 }
 
 export const DEFAULT_GALLERY_ITEMS: GalleryItem[] = [
+  {
+    id: 'infusion-centre-launch',
+    title: 'Infusion Therapy Centre Inauguration Address',
+    category: 'leadership',
+    categoryLabel: 'Leadership & Practice',
+    imageSrc: '/images/gallery_infusion_address.jpg',
+    imageAlt: 'Dr. Jem Kalathil speaking at the Infusion Therapy Centre inauguration alongside oncology colleagues',
+    description: 'Dr. Jem Kalathil delivering clinical remarks at the launch of the dedicated oncology Infusion Therapy Centre.',
+  },
+  {
+    id: 'infusion-centre-keynote',
+    title: 'Oncology Infusion Centre Official Launch',
+    category: 'events',
+    categoryLabel: 'Events & Outreach',
+    imageSrc: '/images/gallery_infusion_launch.jpg',
+    imageAlt: 'Dr. Jem Kalathil, Malayalam actor Saiju Kurup, and senior clinicians inaugurating the Infusion Therapy Centre',
+    description: 'Inauguration of the dedicated Infusion Therapy Centre with guest Saiju Kurup and multidisciplinary oncology faculty.',
+  },
+  {
+    id: 'infusion-centre-dialogue',
+    title: 'Clinical Dialogue With Guest & Specialists',
+    category: 'events',
+    categoryLabel: 'Events & Outreach',
+    imageSrc: '/images/gallery_infusion_dialogue.jpg',
+    imageAlt: 'Dr. Jem Kalathil conversing with actor Saiju Kurup and clinical team in Kochi',
+    description: 'Dr. Jem Kalathil in discussion with Saiju Kurup and clinical leadership following the infusion facility launch.',
+  },
+  {
+    id: 'infusion-centre-team-honour',
+    title: 'Oncology Team & Inaugural Memento Presentation',
+    category: 'leadership',
+    categoryLabel: 'Leadership & Practice',
+    imageSrc: '/images/gallery_infusion_leadership.jpg',
+    imageAlt: 'Dr. Jem Kalathil and oncology specialists presenting a commemorative Kerala snake-boat memento to Saiju Kurup',
+    description: 'Surgical, medical, and clinical oncology faculty gathered with guest Saiju Kurup after the inauguration ceremony.',
+  },
+  {
+    id: 'ride-for-life-keynote',
+    title: 'Breast Cancer Awareness Keynote Remarks',
+    category: 'events',
+    categoryLabel: 'Events & Outreach',
+    imageSrc: '/images/gallery_ride_for_life_keynote.jpg',
+    imageAlt: 'Dr. Jem Kalathil speaking into a microphone during the Breast Cancer Awareness Ride For Life campaign',
+    description: 'Dr. Jem Kalathil highlighting early detection and public breast cancer awareness before the community cyclothon.',
+  },
+  {
+    id: 'ride-for-life-address',
+    title: 'Ride For Life Awareness Flag-Off Address',
+    category: 'events',
+    categoryLabel: 'Events & Outreach',
+    imageSrc: '/images/gallery_ride_for_life_address.jpg',
+    imageAlt: 'Dr. Jem Kalathil addressing clinicians and awareness participants at the Ride For Life breast cancer campaign',
+    description: 'Addressing community riders and clinical colleagues at the Ride For Life Breast Cancer Awareness initiative.',
+  },
+  {
+    id: 'ride-for-life-briefing',
+    title: 'Pre-Ride Clinical Briefing & Community Launch',
+    category: 'events',
+    categoryLabel: 'Events & Outreach',
+    imageSrc: '/images/gallery_ride_for_life_briefing.jpg',
+    imageAlt: 'Cyclists, volunteers, and clinical faculty gathered before the Ride For Life cyclothon flag-off',
+    description: 'Pre-ride clinical briefing bringing together doctors, care coordinators, and community cyclists for cancer awareness.',
+  },
+  {
+    id: 'ride-for-life-cyclists',
+    title: 'Community Cyclists · Breast Cancer Awareness',
+    category: 'events',
+    categoryLabel: 'Events & Outreach',
+    imageSrc: '/images/gallery_ride_for_life_cyclists.jpg',
+    imageAlt: 'Large group of cyclists with awareness banners lined up for the Ride For Life cyclothon',
+    description: 'Participating riders and medical staff united in promoting early screening and public awareness of breast cancer.',
+  },
+  {
+    id: 'ride-for-life-team-lineup',
+    title: 'Awareness Campaign Volunteers & Care Team',
+    category: 'events',
+    categoryLabel: 'Events & Outreach',
+    imageSrc: '/images/gallery_ride_for_life_team.jpg',
+    imageAlt: 'Volunteers and medical team posing in front of the Ride For Life breast cancer awareness banner',
+    description: 'Clinical support teams and awareness volunteers participating in the annual Ride For Life outreach campaign.',
+  },
+  {
+    id: 'ride-for-life-startline',
+    title: 'Cyclothon Starting Line · Early Detection Drive',
+    category: 'events',
+    categoryLabel: 'Events & Outreach',
+    imageSrc: '/images/gallery_ride_for_life_peloton.jpg',
+    imageAlt: 'Awareness riders lined up at the start of the Ride For Life breast cancer cyclothon',
+    description: 'Cyclists ready at the flag-off point championing accessible breast cancer screening across Kerala.',
+  },
   {
     id: 'consultation-suite',
     title: 'Compassionate Consultation Suite',
@@ -685,8 +775,10 @@ export async function fetchGalleryItems(): Promise<GalleryItem[]> {
       const termSlugs = terms.map((t: any) => t.slug?.toLowerCase() || '');
       const fullText = (title + ' ' + description).toLowerCase();
 
-      let cat: 'consultations' | 'surgical' | 'campus' | 'leadership' = 'consultations';
-      if (termSlugs.includes('surgical') || fullText.includes('surgical') || fullText.includes('robotic') || fullText.includes('hipec') || fullText.includes('theatre') || fullText.includes('or')) {
+      let cat: 'consultations' | 'surgical' | 'campus' | 'leadership' | 'events' = 'consultations';
+      if (termSlugs.includes('events') || fullText.includes('event') || fullText.includes('awareness') || fullText.includes('inauguration')) {
+        cat = 'events';
+      } else if (termSlugs.includes('surgical') || fullText.includes('surgical') || fullText.includes('robotic') || fullText.includes('hipec') || fullText.includes('theatre') || fullText.includes('or')) {
         cat = 'surgical';
       } else if (termSlugs.includes('campus') || fullText.includes('campus') || fullText.includes('hospital') || fullText.includes('environment')) {
         cat = 'campus';
@@ -701,6 +793,7 @@ export async function fetchGalleryItems(): Promise<GalleryItem[]> {
         surgical: 'Surgical Suites & Technology',
         campus: 'Surgical Campus & Environment',
         leadership: 'Surgical Leadership',
+        events: 'Events & Outreach',
       };
 
       return {
