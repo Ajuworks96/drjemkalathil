@@ -61,7 +61,7 @@ export const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ onRequestS
       headline: post.title,
       description: post.seo?.description || post.excerpt.replace(/<[^>]+>/g, '').trim(),
       datePublished: post.date,
-      image: post.featuredImage || 'https://drjemkalathil.vercel.app/images/clinical_case_review.jpg',
+      image: post.featuredImage || 'https://drjemkalathil.vercel.app/images/clinical_breast_consultation.jpg',
       author: {
         '@type': 'Physician',
         name: post.authorName || 'Dr. Jem Kalathil',

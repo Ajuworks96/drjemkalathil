@@ -61,7 +61,7 @@ export const SIMPLE_CLINICAL_AREAS = [
     domainId: 'breast-oncology',
     specialties: ['Breast Cancer Surgery, Oncoplasty & Reconstruction', 'Radio-Guided Surgery', 'Organ Preservation'],
     description: 'Surgical precision that preserves tissue, aesthetics, and long-term peace of mind.',
-    imageSrc: '/images/clinical_case_review.jpg',
+    imageSrc: '/images/clinical_breast_consultation.jpg',
     imageAlt: 'Oncoplastic breast surgery margin planning and diagnostic review',
   },
   {
@@ -93,7 +93,7 @@ export const CLINICAL_AREAS: ClinicalAreaDetailedItem[] = [
     subtitle: 'TISSUE PRESERVATION & MARGIN CONTROL',
     description:
       'Advancing breast conservation through oncoplastic techniques that avoid mastectomy where clinically feasible, without compromising radical disease clearance. Integrating radio-guided surgery, sentinel lymph node biopsies, and aesthetic volume displacement.',
-    imageSrc: '/images/clinical_case_review.jpg',
+    imageSrc: '/images/clinical_breast_consultation.jpg',
     procedures: [
       'Organ-Preserving Oncoplasty with Advanced Reconstructive Techniques',
       'Radio-Guided Surgery (ROLL, SNOLL & Dual-Tracer Sentinel Node Biopsy)',
@@ -192,7 +192,7 @@ export const EDITORIAL_CHAPTERS: EditorialChapterData[] = [
       'Immediate Autologous & Implant-Based Breast Reconstruction',
     ],
     clinicalFocus: 'Complete Clear Margins with Enduring Anatomical Dignity',
-    imageSrc: '/images/clinical_case_review.jpg',
+    imageSrc: '/images/clinical_breast_consultation.jpg',
     imageAlt: 'Histopathological margin analysis and targeted cross-sectional breast surgical planning',
     domainId: 'breast-oncology',
     specNotes: [
@@ -248,8 +248,8 @@ export const CLINICAL_PILLARS: ClinicalPillarData[] = [
       'Appropriate for early and locally advanced breast cancer (invasive ductal/lobular, DCIS), patients previously advised total mastectomy who wish to explore conservative alternatives, and cases requiring secondary symmetry correction.',
     primaryGoal:
       'Curative oncological clearance with enduring anatomical integrity and psychological well-being.',
-    imageSrc: '/images/clinical_case_review.jpg',
-    imageAlt: 'Detailed case analysis of breast imaging and histopathological margins',
+    imageSrc: '/images/clinical_breast_consultation.jpg',
+    imageAlt: 'Surgical oncologist consulting with breast oncology patient and family on imaging and margins',
   },
   {
     id: 'peritoneal-hipec',
@@ -270,8 +270,8 @@ export const CLINICAL_PILLARS: ClinicalPillarData[] = [
       'Patients with pseudomyxoma peritonei, appendiceal adenocarcinomas, recurrent or advanced epithelial ovarian cancers, and strictly localized colorectal peritoneal metastases with low to moderate PCI scores.',
     primaryGoal:
       'Achieving CC-0/CC-1 complete cytoreduction to transform previously terminal diagnoses into durable long-term disease control.',
-    imageSrc: '/images/surgical_theatre.jpg',
-    imageAlt: 'High-precision surgical theater prepared for extensive cytoreductive peritonectomy',
+    imageSrc: '/images/clinical_hipec_team.jpg',
+    imageAlt: 'Surgical oncology team collaborating in cytoreductive peritonectomy theatre',
   },
   {
     id: 'sarcoma-soft-tissue',
@@ -314,8 +314,8 @@ export const CLINICAL_PILLARS: ClinicalPillarData[] = [
       'Patients with gastric carcinoma, colorectal malignancies, and locally advanced pelvic masses.',
     primaryGoal:
       'Total oncological margin clearance coupled with sphincter and functional gastrointestinal continuity.',
-    imageSrc: '/images/aster_medcity_campus.jpg',
-    imageAlt: 'Aster Medcity medical campus setting overlooking Kerala backwaters',
+    imageSrc: '/images/clinical_kochi_welcome_desk.jpg',
+    imageAlt: 'Clinical coordination team welcoming oncology patients in Kochi overlooking Kerala backwaters',
   },
 ];
 

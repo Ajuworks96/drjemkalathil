@@ -66,13 +66,13 @@ export const ClinicalContextSection: React.FC = () => {
           <div className="context-visual-col">
             <div className="context-image-wrapper">
               <img
-                src="/images/aster_medcity_campus.jpg"
-                alt="Quaternary surgical oncology hospital campus along the Cheranallur waterfront in Kochi"
+                src="/images/clinical_kochi_welcome_desk.jpg"
+                alt="Clinical surgical oncology coordination lounge welcoming patients along the Cheranallur backwaters in Kochi"
                 className="context-campus-image"
               />
               <div className="context-caption-strip">
-                <span className="caption-tag">QUATERNARY SURGICAL CAMPUS · KOCHI, KERALA</span>
-                <span className="caption-sub">A serene, waterfront healing campus engineered for advanced surgical oncology</span>
+                <span className="caption-tag">CLINICAL CONSULTATION SETTING · KOCHI, KERALA</span>
+                <span className="caption-sub">A serene waterfront clinical base supporting multidisciplinary surgical oncology care</span>
               </div>
             </div>
           </div>

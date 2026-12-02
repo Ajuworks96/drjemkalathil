@@ -48,8 +48,8 @@ const SPECIALTY_SECTIONS: SpecialtySectionDef[] = [
     badgeLabel: 'BREAST ONCOLOGY',
     description:
       'Advancing breast conservation through oncoplastic techniques that avoid mastectomy where clinically feasible, without compromising radical disease clearance. Integrating radio-guided surgery, sentinel lymph node biopsies, and aesthetic volume displacement.',
-    imageSrc: '/images/clinical_case_review.jpg',
-    imageCaptionBadge: 'MINIMALLY INVASIVE SURGICAL ONCOLOGY',
+    imageSrc: '/images/clinical_breast_consultation.jpg',
+    imageCaptionBadge: 'ONCOPLASTIC SURGICAL CONSULTATION & MARGIN PLANNING',
     scenarios: [
       {
         badge: 'ORGAN PRESERVATION',
@@ -131,8 +131,8 @@ const SPECIALTY_SECTIONS: SpecialtySectionDef[] = [
     badgeLabel: 'PERITONEAL ONCOLOGY',
     description:
       'Pioneering aggressive multi-compartment peritonectomy combined with Hyperthermic Intraperitoneal Chemotherapy (41.5°C–42.5°C) for patients historically deemed inoperable due to peritoneal spread from colorectal, ovarian, or appendiceal origins.',
-    imageSrc: '/images/hipec_perfusion_suite.jpg',
-    imageCaptionBadge: 'QUATERNARY PERFUSION THEATRE',
+    imageSrc: '/images/clinical_hipec_team.jpg',
+    imageCaptionBadge: 'MULTIDISCIPLINARY CYTOREDUCTIVE & HIPEC SURGICAL TEAM',
     scenarios: [
       {
         badge: 'INOPERABLE OPINION',
@@ -200,8 +200,8 @@ const SPECIALTY_SECTIONS: SpecialtySectionDef[] = [
     badgeLabel: 'GYNAECOLOGICAL ONCOLOGY',
     description:
       'Subspecialty surgical oncology for advanced ovarian, uterine, and cervical malignancies. Implementing radical pelvic cytoreduction, retroperitoneal lymphadenectomy, and nerve-sparing radical hysterectomies.',
-    imageSrc: '/images/neutral_hipec_or.jpg',
-    imageCaptionBadge: 'ADVANCED PELVIC ONCOLOGY',
+    imageSrc: '/images/clinical_gynec_specialists.jpg',
+    imageCaptionBadge: 'PELVIC ONCOLOGY IMAGING & SPECIALIST BRIEFING',
     scenarios: [
       {
         badge: 'OVARIAN MALIGNANCY',
@@ -338,8 +338,8 @@ const SPECIALTY_SECTIONS: SpecialtySectionDef[] = [
     badgeLabel: 'SURGICAL ONCOLOGY',
     description:
       'Compartmental resection for complex trunk and extremity soft tissue sarcomas, gastrointestinal malignancies, endocrine tumors, and locally advanced abdominal neoplasms requiring multi-organ resection.',
-    imageSrc: '/images/surgical_precision_instruments.jpg',
-    imageCaptionBadge: 'COMPREHENSIVE ONCOLOGICAL SUITE',
+    imageSrc: '/images/clinical_general_sarcoma_team.jpg',
+    imageCaptionBadge: 'SURGICAL ONCOLOGY TEAM PLANNING & COMPARTMENTAL RESECTION',
     scenarios: [
       {
         badge: 'SARCOMA PRESERVATION',
@@ -430,6 +430,61 @@ const CLINICAL_PAGE_FAQS = [
       'A multidisciplinary tumor board prevents the single-specialist bias that is the most common cause of suboptimal oncological decisions. When a surgical oncologist reviews a case alone, they see it through a surgical lens. When the same case is reviewed with a medical oncologist, radiation oncologist, and specialist pathologist simultaneously, the sequencing of treatment — surgery before or after chemotherapy, radiation margins that protect the surgical field, pathological biomarkers that change the operative plan — is optimised across all disciplines before any single treatment begins. For every patient seen through Hope & Clarity, no surgical recommendation is issued before this board review is complete.',
   },
 ];
+
+const renderScenarioIcon = (idx: number) => {
+  const icons = [
+    <svg key="shield" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+      <path d="m9 12 2 2 4-4" />
+    </svg>,
+    <svg key="scan" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="8" />
+      <line x1="21" y1="21" x2="16.65" y2="16.65" />
+    </svg>,
+    <svg key="pulse" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+    </svg>,
+    <svg key="target" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="10" />
+      <circle cx="12" cy="12" r="6" />
+      <circle cx="12" cy="12" r="2" />
+    </svg>,
+    <svg key="layers" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <polygon points="12 2 2 7 12 12 22 7 12 2" />
+      <polyline points="2 17 12 22 22 17" />
+      <polyline points="2 12 12 17 22 12" />
+    </svg>,
+    <svg key="heart" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+    </svg>,
+  ];
+  return icons[idx % icons.length];
+};
+
+const renderSocialPlatformIcon = (platform: 'youtube' | 'instagram' | 'facebook') => {
+  if (platform === 'youtube') {
+    return (
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#FF4D4F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" />
+        <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#FF4D4F" stroke="none" />
+      </svg>
+    );
+  }
+  if (platform === 'instagram') {
+    return (
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F472B6" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+      </svg>
+    );
+  }
+  return (
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+    </svg>
+  );
+};
 
 export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestSecondOpinion }) => {
   const { siteSettings, clinicalAreasPage } = useSiteContent();
@@ -524,8 +579,8 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
           {/* Full-width Atmospheric Hero Visual Frame (A5 & B4) */}
           <div className="clinical-hero-visual-banner">
             <img
-              src="/images/surgical_theatre.jpg"
-              alt="Quaternary surgical operating suite equipped for high-precision oncology resections"
+              src="/images/clinical_areas_hero_team.jpg"
+              alt="Senior surgical oncologist and specialist surgical team reviewing high-resolution oncology imaging"
               className="clinical-hero-banner-img"
               loading="eager"
             />
@@ -548,7 +603,7 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
                     type="button"
                     role="tab"
                     aria-selected={isActive}
-                    className={`specialty-anchor-tab ${isActive ? 'is-active' : ''}`}
+                    className={`specialty-anchor-tab theme-${sec.id} ${isActive ? 'is-active' : ''}`}
                     onClick={() => scrollToSection(sec.anchorId)}
                   >
                     <span className="tab-number">{sec.number}</span>
@@ -570,7 +625,7 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
             <section
               key={spec.id}
               id={spec.anchorId}
-              className={`specialty-detailed-chapter ${isFirst ? 'is-first-specialty' : ''}`}
+              className={`specialty-detailed-chapter theme-${spec.id} ${isFirst ? 'is-first-specialty' : ''}`}
               aria-label={spec.title}
             >
               <div className="editorial-container">
@@ -598,7 +653,12 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
                 <div className="specialty-scenarios-grid">
                   {spec.scenarios.map((scen, idx) => (
                     <div key={idx} className="specialty-scenario-card">
-                      <span className="scenario-badge">{scen.badge}</span>
+                      <div className="scenario-card-top">
+                        <span className="scenario-icon-badge" aria-hidden="true">
+                          {renderScenarioIcon(idx)}
+                        </span>
+                        <span className="scenario-badge">{scen.badge}</span>
+                      </div>
                       <h4 className="scenario-title">{scen.title}</h4>
                       <p className="scenario-desc">{scen.text}</p>
                     </div>
@@ -633,6 +693,12 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
                 <div className="discipline-benchmarks-grid">
                   <div className="benchmark-card">
                     <div className="benchmark-card-head">
+                      <span className="benchmark-icon-badge benchmark-icon-emerald" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                          <path d="m9 12 2 2 4-4" />
+                        </svg>
+                      </span>
                       <span className="b-badge">RADICALITY BENCHMARK</span>
                     </div>
                     <span className="benchmark-card-label">Margin Standard</span>
@@ -642,6 +708,13 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
 
                   <div className="benchmark-card">
                     <div className="benchmark-card-head">
+                      <span className="benchmark-icon-badge benchmark-icon-sky" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                          <circle cx="12" cy="12" r="10" />
+                          <circle cx="12" cy="12" r="6" />
+                          <circle cx="12" cy="12" r="2" />
+                        </svg>
+                      </span>
                       <span className="b-badge">SURGICAL TECHNIQUE</span>
                     </div>
                     <span className="benchmark-card-label">Key Technique</span>
@@ -651,6 +724,11 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
 
                   <div className="benchmark-card">
                     <div className="benchmark-card-head">
+                      <span className="benchmark-icon-badge benchmark-icon-rose" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                          <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                        </svg>
+                      </span>
                       <span className="b-badge">PRIMARY RECOVERY GOAL</span>
                     </div>
                     <span className="benchmark-card-label">Primary Goal</span>
@@ -769,9 +847,14 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
                 <div className="specialty-social-secondary-cta">
                   <div className="specialty-social-left">
                     <span className="specialty-social-platform-pill">
-                      {spec.socialCta.platform === 'youtube' ? 'YouTube' : spec.socialCta.platform === 'instagram' ? 'Instagram' : 'Facebook'}
-                      {' · '}
-                      <span className="specialty-social-handle-text">{spec.socialCta.handle}</span>
+                      <span className="specialty-social-icon-wrap">
+                        {renderSocialPlatformIcon(spec.socialCta.platform)}
+                      </span>
+                      <span>
+                        {spec.socialCta.platform === 'youtube' ? 'YouTube' : spec.socialCta.platform === 'instagram' ? 'Instagram' : 'Facebook'}
+                        {' · '}
+                        <span className="specialty-social-handle-text">{spec.socialCta.handle}</span>
+                      </span>
                     </span>
                     <span className="specialty-social-kicker">{spec.socialCta.kicker}</span>
                   </div>
@@ -818,8 +901,8 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
           <div className="protocol-showcase-visual">
             <div className="protocol-visual-frame">
               <img
-                src="/images/clinical_intake_dossier.jpg"
-                alt="Multidisciplinary Oncology Tumor Board Case Review and Diagnostic Dossier Analysis"
+                src="/images/clinical_mdt_tumor_board.jpg"
+                alt="Multidisciplinary Oncology Tumor Board physicians reviewing PET-CT and MRI diagnostic scans"
                 className="protocol-banner-img"
                 loading="lazy"
               />
@@ -837,7 +920,14 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
           <div className="protocol-pillars-grid">
             <div className="protocol-card">
               <div className="protocol-card-top">
-                <span className="protocol-number">01</span>
+                <div className="protocol-title-group">
+                  <span className="protocol-icon-badge protocol-icon-amber" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    </svg>
+                  </span>
+                  <span className="protocol-number">01</span>
+                </div>
                 <span className="protocol-role-badge">SURGICAL LEAD</span>
               </div>
               <h3 className="protocol-card-title">Surgical Oncologist</h3>
@@ -848,7 +938,14 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
 
             <div className="protocol-card">
               <div className="protocol-card-top">
-                <span className="protocol-number">02</span>
+                <div className="protocol-title-group">
+                  <span className="protocol-icon-badge protocol-icon-teal" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                    </svg>
+                  </span>
+                  <span className="protocol-number">02</span>
+                </div>
                 <span className="protocol-role-badge">SYSTEMIC LEAD</span>
               </div>
               <h3 className="protocol-card-title">Medical Oncologist</h3>
@@ -859,7 +956,15 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
 
             <div className="protocol-card">
               <div className="protocol-card-top">
-                <span className="protocol-number">03</span>
+                <div className="protocol-title-group">
+                  <span className="protocol-icon-badge protocol-icon-rose" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <circle cx="12" cy="12" r="10" />
+                      <circle cx="12" cy="12" r="4" />
+                    </svg>
+                  </span>
+                  <span className="protocol-number">03</span>
+                </div>
                 <span className="protocol-role-badge">RADIATION LEAD</span>
               </div>
               <h3 className="protocol-card-title">Radiation Oncologist</h3>
@@ -870,7 +975,18 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
 
             <div className="protocol-card">
               <div className="protocol-card-top">
-                <span className="protocol-number">04</span>
+                <div className="protocol-title-group">
+                  <span className="protocol-icon-badge protocol-icon-violet" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M6 18h8" />
+                      <path d="M3 22h18" />
+                      <path d="M14 22a7 7 0 1 0 0-14h-1" />
+                      <path d="M9 14h2" />
+                      <path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z" />
+                    </svg>
+                  </span>
+                  <span className="protocol-number">04</span>
+                </div>
                 <span className="protocol-role-badge">CELLULAR LEAD</span>
               </div>
               <h3 className="protocol-card-title">Specialist Onco-Pathologist</h3>

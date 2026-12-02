@@ -77,8 +77,8 @@ export const ClinicalChaptersSection: React.FC<ClinicalChaptersSectionProps> = (
             <div className="ch1-media-col">
               <div className="ch1-image-stage">
                 <img
-                  src="/images/neutral_hipec_or.jpg"
-                  alt="High-precision cytoreductive surgery and HIPEC clinical theatre"
+                  src="/images/clinical_hipec_team.jpg"
+                  alt="Multidisciplinary cytoreductive surgery and HIPEC surgical team collaborating in the operating suite"
                   className="ch1-image"
                   loading="lazy"
                 />
@@ -142,8 +142,8 @@ export const ClinicalChaptersSection: React.FC<ClinicalChaptersSectionProps> = (
             <div className="ch2-media-col">
               <div className="ch2-image-stage">
                 <img
-                  src="/images/surgical_precision_instruments.jpg"
-                  alt="High-precision robotic instrumentation and sterile oncoplastic surgical margin planning"
+                  src="/images/clinical_breast_consultation.jpg"
+                  alt="Senior surgical oncologist consulting warmly with breast oncology patient and family on organ-preserving care"
                   className="ch2-image"
                   loading="lazy"
                 />

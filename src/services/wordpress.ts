@@ -62,7 +62,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Breast Oncology',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 5,
-    featuredImage: '/images/clinical_case_review.jpg',
+    featuredImage: '/images/clinical_breast_consultation.jpg',
     seo: {
       title: 'Oncoplastic Breast Surgery in Kerala | Dr. Jem Kalathil',
       description:
@@ -87,7 +87,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Surgical Options',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 7,
-    featuredImage: '/images/hipec_perfusion_suite.jpg',
+    featuredImage: '/images/clinical_hipec_team.jpg',
     seo: {
       title: 'HIPEC Surgery & Cytoreduction in Kochi | Dr. Jem Kalathil',
       description:
@@ -116,7 +116,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Second Opinions',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 4,
-    featuredImage: '/images/clinical_intake_dossier.jpg',
+    featuredImage: '/images/clinical_mdt_tumor_board.jpg',
     seo: {
       title: 'Cancer Second Opinion in Kochi, Kerala | Dr. Jem Kalathil',
       description:
@@ -144,7 +144,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Surgical Options',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 6,
-    featuredImage: '/images/surgical_precision_instruments.jpg',
+    featuredImage: '/images/clinical_general_sarcoma_team.jpg',
     seo: {
       title: 'Robotic Cancer Surgery in Kochi | Dr. Jem Kalathil',
       description:
@@ -174,7 +174,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Understanding Your Diagnosis',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 5,
-    featuredImage: '/images/clinical_intake_dossier.jpg',
+    featuredImage: '/images/clinical_mdt_tumor_board.jpg',
     seo: {
       title: 'Understanding Cancer Staging | Dr. Jem Kalathil',
       description:
@@ -202,7 +202,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Understanding Your Diagnosis',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 6,
-    featuredImage: '/images/clinical_case_review.jpg',
+    featuredImage: '/images/clinical_breast_consultation.jpg',
     seo: {
       title: 'Decoding Your Oncology Pathology Report | Dr. Jem Kalathil',
       description:
@@ -227,7 +227,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Surgical Options',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 6,
-    featuredImage: '/images/surgical_precision_instruments.jpg',
+    featuredImage: '/images/clinical_general_sarcoma_team.jpg',
     seo: {
       title: 'Laparoscopic vs Open Cancer Surgery | Dr. Jem Kalathil',
       description:
@@ -252,7 +252,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Surgical Options',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 7,
-    featuredImage: '/images/neutral_hipec_or.jpg',
+    featuredImage: '/images/clinical_gynec_specialists.jpg',
     seo: {
       title: 'Cytoreductive Surgery Patient Guide | Dr. Jem Kalathil',
       description:
@@ -280,7 +280,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Before & After Surgery',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 5,
-    featuredImage: '/images/clinical_intake_dossier.jpg',
+    featuredImage: '/images/clinical_mdt_tumor_board.jpg',
     seo: {
       title: 'Pre-Surgical Oncology Checklist | Dr. Jem Kalathil',
       description:
@@ -307,7 +307,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Before & After Surgery',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 5,
-    featuredImage: '/images/clinical_case_review.jpg',
+    featuredImage: '/images/clinical_breast_consultation.jpg',
     seo: {
       title: 'First 72 Hours After Abdominal Cancer Surgery | Dr. Jem Kalathil',
       description:
@@ -567,8 +567,8 @@ export const DEFAULT_GALLERY_ITEMS: GalleryItem[] = [
     title: 'Compassionate Consultation Suite',
     category: 'consultations',
     categoryLabel: 'Patient Care & Consultation',
-    imageSrc: '/images/clinical_intake_dossier.jpg',
-    imageAlt: 'Surgical oncology consultation suite with diagnostic records and imaging review workstation',
+    imageSrc: '/images/clinical_breast_consultation.jpg',
+    imageAlt: 'Surgical oncology consultation suite with physician discussing imaging with patient and family',
     description: 'Providing patients and families with unhurried clarity, high-resolution scan reviews, and compassionate clinical guidance when choices seem daunting.',
   },
   {
@@ -582,20 +582,20 @@ export const DEFAULT_GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'campus-environment',
-    title: 'Clinical Campus Environment, Kochi',
+    title: 'Patient Coordination Lounge, Kochi',
     category: 'campus',
-    categoryLabel: 'Surgical Campus',
-    imageSrc: '/images/aster_medcity_campus.jpg',
-    imageAlt: 'Quaternary waterfront hospital campus in Kochi, Kerala',
-    description: 'A quaternary oncology centre on the serene Cheranallur backwaters, Kochi — offering a healing environment for complex surgical care.',
+    categoryLabel: 'Clinical Location · Kochi',
+    imageSrc: '/images/clinical_kochi_welcome_desk.jpg',
+    imageAlt: 'Clinical coordination lounge welcoming oncology patients overlooking Kerala backwaters in Kochi',
+    description: 'A calm clinical consultation setting along the serene Cheranallur backwaters, Kochi — supporting families before complex surgical care.',
   },
   {
     id: 'mdt-case-review',
     title: 'Multidisciplinary Tumor Board (MDT) Review',
     category: 'consultations',
     categoryLabel: 'Clinical Review',
-    imageSrc: '/images/clinical_case_review.jpg',
-    imageAlt: 'Multidisciplinary oncology tumor board reviewing imaging and treatment protocols',
+    imageSrc: '/images/clinical_mdt_tumor_board.jpg',
+    imageAlt: 'Multidisciplinary oncology tumor board physicians reviewing imaging and treatment protocols together',
     description: 'Cross-verifying histological staging, resection boundaries, and multimodal sequencing among surgical, medical, and radiation oncology specialists.',
   },
   {
@@ -603,8 +603,8 @@ export const DEFAULT_GALLERY_ITEMS: GalleryItem[] = [
     title: 'Advanced daVinci Robotic Oncology Suite',
     category: 'surgical',
     categoryLabel: 'Surgical Technology',
-    imageSrc: '/images/surgical_precision_instruments.jpg',
-    imageAlt: 'Advanced robotic surgical console instrumentation for minimally invasive oncological resections',
+    imageSrc: '/images/robotic_oncology_frontier.jpg',
+    imageAlt: 'Surgical oncologist and surgical team operating robotic oncology console for minimally invasive resections',
     description: 'Enabling sub-millimeter precision, 3D magnified visualization, and minimal tissue trauma for pelvic, gastrointestinal, and retroperitoneal cancers.',
   },
   {
@@ -612,26 +612,26 @@ export const DEFAULT_GALLERY_ITEMS: GalleryItem[] = [
     title: 'Quaternary Cytoreductive Perfusion Theatre',
     category: 'surgical',
     categoryLabel: 'Surgical Technology',
-    imageSrc: '/images/hipec_perfusion_suite.jpg',
-    imageAlt: 'Specialized surgical theatre equipped for cytoreductive surgery and heated intraperitoneal chemotherapy',
+    imageSrc: '/images/clinical_hipec_team.jpg',
+    imageAlt: 'Specialized surgical team preparing cytoreductive surgery and heated intraperitoneal chemotherapy',
     description: 'Engineered specifically for extended cytoreductive peritonectomy and continuous 42°C Hyperthermic Intraperitoneal Chemotherapy (HIPEC) perfusions.',
   },
   {
     id: 'frozen-section-suite',
-    title: 'Intraoperative Histopathology & Frozen Section Suite',
+    title: 'Specialist Diagnostic & Margin Assessment Suite',
     category: 'surgical',
     categoryLabel: 'Surgical Technology',
-    imageSrc: '/images/neutral_hipec_or.jpg',
-    imageAlt: 'Intraoperative frozen section analysis enabling immediate margin clearance',
-    description: 'Real-time intraoperative frozen section analysis enabling immediate confirmation of microscopic margins while surgery is underway.',
+    imageSrc: '/images/clinical_gynec_specialists.jpg',
+    imageAlt: 'Surgical oncology specialists reviewing pelvic and oncological scans together',
+    description: 'Collaborative radiological and frozen-section margin validation to safeguard complete tumour clearance during surgery.',
   },
   {
     id: 'dedicated-patient-care',
     title: 'Second Opinion Clinical Evaluation',
     category: 'consultations',
     categoryLabel: 'Patient Care & Consultation',
-    imageSrc: '/images/dr_jem_kalathil.jpg',
-    imageAlt: 'Dr. Jem Kalathil dedicated second opinion clinic',
+    imageSrc: '/images/clinical_areas_hero_team.jpg',
+    imageAlt: 'Surgical oncology specialist team conducting collaborative case evaluation',
     description: 'Offering objective, calm second opinions to confirm diagnoses, verify resectability, and avoid unnecessary total mastectomies or premature palliative conclusions.',
   },
 ];
@@ -672,7 +672,7 @@ export async function fetchGalleryItems(): Promise<GalleryItem[]> {
         featuredMedia?.source_url ||
         post.jetpack_featured_media_url ||
         DEFAULT_GALLERY_ITEMS[idx % DEFAULT_GALLERY_ITEMS.length]?.imageSrc ||
-        '/images/surgical_precision_instruments.jpg';
+        '/images/clinical_areas_hero_team.jpg';
 
       const title = post.title?.rendered?.replace(/<[^>]+>/g, '').trim() || 'Clinical Infrastructure';
       const description =

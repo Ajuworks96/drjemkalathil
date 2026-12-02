@@ -170,7 +170,7 @@ export const ArticlesPage: React.FC<ArticlesPageProps> = ({ onRequestSecondOpini
                   <div className="featured-media-col">
                     <Link to={`/articles/${featuredPost.slug}`} className="featured-img-anchor">
                       <img
-                        src={featuredPost.featuredImage || '/images/clinical_case_review.jpg'}
+                        src={featuredPost.featuredImage || '/images/clinical_breast_consultation.jpg'}
                         alt={featuredPost.title}
                         className="featured-post-img"
                         loading="eager"
@@ -229,7 +229,7 @@ export const ArticlesPage: React.FC<ArticlesPageProps> = ({ onRequestSecondOpini
                     <div className="article-card-media-wrapper">
                       <Link to={`/articles/${post.slug}`} className="card-img-anchor">
                         <img
-                          src={post.featuredImage || '/images/clinical_case_review.jpg'}
+                          src={post.featuredImage || '/images/clinical_breast_consultation.jpg'}
                           alt={post.title}
                           className="article-card-thumb"
                           loading="lazy"

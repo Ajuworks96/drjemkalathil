@@ -122,8 +122,8 @@ export const ContactPage: React.FC = () => {
               <div className="contact-card-premium">
                 <div className="contact-card-image-wrap">
                   <img
-                    src="/images/aster_medcity_campus.jpg"
-                    alt="Aster Medcity Waterfront Quaternary Hospital Campus Kochi"
+                    src="/images/clinical_kochi_welcome_desk.jpg"
+                    alt="Clinical oncology coordination lounge welcoming patients in Kochi, Kerala"
                     className="campus-feature-img"
                   />
                   <div className="campus-status-pill">
@@ -141,7 +141,11 @@ export const ContactPage: React.FC = () => {
 
                   <div className="contact-methods-list">
                     <div className="contact-method-item">
-                      <div className="method-icon-wrap">📞</div>
+                      <div className="method-icon-wrap method-icon-sky" aria-hidden="true">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
+                          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                      </div>
                       <div>
                         <span className="method-label">Direct Clinical Secretary Desk</span>
                         <a href={`tel:${siteSettings.secretaryPhone.replace(/\s+/g, '')}`} className="method-val">{siteSettings.secretaryPhone}</a>
@@ -149,7 +153,11 @@ export const ContactPage: React.FC = () => {
                     </div>
 
                     <div className="contact-method-item">
-                      <div className="method-icon-wrap">💬</div>
+                      <div className="method-icon-wrap method-icon-emerald" aria-hidden="true">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
+                          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                        </svg>
+                      </div>
                       <div>
                         <span className="method-label">WhatsApp Oncology Coordinator</span>
                         <a
@@ -164,7 +172,12 @@ export const ContactPage: React.FC = () => {
                     </div>
 
                     <div className="contact-method-item">
-                      <div className="method-icon-wrap">✉️</div>
+                      <div className="method-icon-wrap method-icon-amber" aria-hidden="true">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
+                          <rect width="20" height="16" x="2" y="4" rx="2" />
+                          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                        </svg>
+                      </div>
                       <div>
                         <span className="method-label">Clinical Secretary Email</span>
                         <a href={`mailto:${siteSettings.consultationEmail}`} className="method-val">
@@ -174,7 +187,12 @@ export const ContactPage: React.FC = () => {
                     </div>
 
                     <div className="contact-method-item">
-                      <div className="method-icon-wrap">🏥</div>
+                      <div className="method-icon-wrap method-icon-teal" aria-hidden="true">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
+                          <circle cx="12" cy="12" r="10" />
+                          <polyline points="12 6 12 12 16 14" />
+                        </svg>
+                      </div>
                       <div>
                         <span className="method-label">Outpatient Consultation Hours</span>
                         <span className="method-val-text">{siteSettings.opdSchedule}</span>
@@ -186,7 +204,7 @@ export const ContactPage: React.FC = () => {
                       <span className="contact-social-heading">Connect on Social Channels</span>
                       <div className="contact-social-grid">
                         <a href={siteSettings.instagramUrl || 'https://www.instagram.com/dr.jemkalathil/'} target="_blank" rel="noopener noreferrer" className="contact-social-pill" title="Follow on Instagram">
-                          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F472B6" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
                             <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
                             <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
                             <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
@@ -194,20 +212,20 @@ export const ContactPage: React.FC = () => {
                           <span>Instagram</span>
                         </a>
                         <a href={siteSettings.facebookUrl || 'https://www.facebook.com/drjemkalathil'} target="_blank" rel="noopener noreferrer" className="contact-social-pill" title="Follow on Facebook">
-                          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
                             <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
                           </svg>
                           <span>Facebook</span>
                         </a>
                         <a href={siteSettings.youtubeUrl || 'https://www.youtube.com/@Dr.JemKalathil'} target="_blank" rel="noopener noreferrer" className="contact-social-pill" title="Watch on YouTube">
-                          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#FF4D4F" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
                             <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.42a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z"/>
-                            <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor"/>
+                            <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#FF4D4F" stroke="none"/>
                           </svg>
                           <span>YouTube</span>
                         </a>
                         <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="contact-social-pill" title="Chat on WhatsApp">
-                          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#25D366" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
                             <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
                           </svg>
                           <span>WhatsApp</span>

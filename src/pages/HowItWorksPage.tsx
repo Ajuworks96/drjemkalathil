@@ -140,8 +140,8 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondO
 
           <div className="subpage-hero-visual-card">
             <img
-              src="/images/clinical_case_review.jpg"
-              alt="Quaternary Surgical Case Evaluation and Radiographic Margins Analysis"
+              src="/images/clinical_breast_consultation.jpg"
+              alt="Surgical oncologist reviewing imaging records calmly with patient and family"
               className="subpage-hero-visual-img"
               loading="eager"
             />
@@ -165,28 +165,28 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondO
             {/* Stage 1 */}
             <div className="pathway-stage-row">
               <div className="stage-num-column">
-                <span className="stage-badge-large">01</span>
+                <span className="stage-badge-large stage-accent-sky">01</span>
                 <span className="stage-timeframe">Within 24 Hours</span>
               </div>
               <div className="stage-info-column">
                 <div className="stage-header-row">
-                  <span className="stage-kicker">STAGE 1 · MEDICAL DOSSIER INTAKE & VERIFICATION</span>
+                  <span className="stage-kicker">STAGE 1 · MEDICAL DOSSIER INTAKE &amp; VERIFICATION</span>
                   <span className="stage-status-indicator">● CLINICAL DESK INTAKE</span>
                 </div>
-                <h3 className="stage-heading">Comprehensive Record Gathering & Specialized Triage</h3>
+                <h3 className="stage-heading">Comprehensive Record Gathering &amp; Specialized Triage</h3>
                 <p className="stage-text">
                   Your medical dossier (biopsy reports, PET-CT/MRI scans, operative notes, and treatment summaries) is securely uploaded or submitted via our clinical secretary. A designated oncology nurse verifies imaging resolutions and coordinates missing parameters so Dr. Jem Kalathil receives a complete, chronological clinical timeline.
                 </p>
                 <div className="stage-checklist-inline">
-                  <span className="checklist-item">✓ Histopathology & IHC Receptor Markers</span>
-                  <span className="checklist-item">✓ High-Resolution Radiology Scans & DICOM CDs</span>
-                  <span className="checklist-item">✓ Primary Oncologist's Current Treatment Proposal</span>
+                  <span className="checklist-item"><span className="checklist-check-dot" aria-hidden="true">✓</span> Histopathology &amp; IHC Receptor Markers</span>
+                  <span className="checklist-item"><span className="checklist-check-dot" aria-hidden="true">✓</span> High-Resolution Radiology Scans &amp; DICOM CDs</span>
+                  <span className="checklist-item"><span className="checklist-check-dot" aria-hidden="true">✓</span> Primary Oncologist&apos;s Current Treatment Proposal</span>
                 </div>
               </div>
               <div className="stage-media-thumb">
                 <img
-                  src="/images/clinical_intake_dossier.jpg"
-                  alt="Clinical Intake Desk and Medical Records Triage"
+                  src="/images/clinical_kochi_welcome_desk.jpg"
+                  alt="Clinical Intake Desk and Medical Records Triage with patients"
                   className="stage-thumb-img"
                   loading="lazy"
                 />
@@ -197,7 +197,7 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondO
             {/* Stage 2 */}
             <div className="pathway-stage-row">
               <div className="stage-num-column">
-                <span className="stage-badge-large">02</span>
+                <span className="stage-badge-large stage-accent-violet">02</span>
                 <span className="stage-timeframe">48 Hours</span>
               </div>
               <div className="stage-info-column">
@@ -205,20 +205,20 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondO
                   <span className="stage-kicker">STAGE 2 · MULTIDISCIPLINARY SCRUTINY</span>
                   <span className="stage-status-indicator">● TUMOR BOARD SCRUTINY</span>
                 </div>
-                <h3 className="stage-heading">Independent Surgical Staging & Tumor Board Evaluation</h3>
+                <h3 className="stage-heading">Independent Surgical Staging &amp; Tumor Board Evaluation</h3>
                 <p className="stage-text">
                   Dr. Jem Kalathil re-evaluates surgical resectability from a quaternary perspective. In complex borderline cases—such as exploring organ preservation where mastectomy was advised, or calculating Sugarbaker PCI feasibility for peritoneal spread—scans are cross-examined within a multidisciplinary oncology panel framework.
                 </p>
                 <div className="stage-checklist-inline">
-                  <span className="checklist-item">✓ Independent Staging & Margin Validation</span>
-                  <span className="checklist-item">✓ Organ-Preserving Feasibility Analysis</span>
-                  <span className="checklist-item">✓ Complete Resection (R0 / CC-0) Feasibility</span>
+                  <span className="checklist-item"><span className="checklist-check-dot" aria-hidden="true">✓</span> Independent Staging &amp; Margin Validation</span>
+                  <span className="checklist-item"><span className="checklist-check-dot" aria-hidden="true">✓</span> Organ-Preserving Feasibility Analysis</span>
+                  <span className="checklist-item"><span className="checklist-check-dot" aria-hidden="true">✓</span> Complete Resection (R0 / CC-0) Feasibility</span>
                 </div>
               </div>
               <div className="stage-media-thumb">
                 <img
-                  src="/images/clinical_case_review.jpg"
-                  alt="Multidisciplinary Tumor Board (MDT) Staging Scrutiny"
+                  src="/images/clinical_mdt_tumor_board.jpg"
+                  alt="Multidisciplinary Tumor Board (MDT) physicians evaluating surgical scans"
                   className="stage-thumb-img"
                   loading="lazy"
                 />
@@ -230,8 +230,8 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondO
             <div className="pathway-visual-interstitial">
               <div className="interstitial-media">
                 <img
-                  src="/images/clinical_case_review.jpg"
-                  alt="Multidisciplinary tumor board scan review"
+                  src="/images/clinical_areas_hero_team.jpg"
+                  alt="Surgical oncology specialists conducting multidisciplinary imaging scrutiny"
                   className="interstitial-img"
                   loading="lazy"
                 />
@@ -251,7 +251,7 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondO
             {/* Stage 3 */}
             <div className="pathway-stage-row">
               <div className="stage-num-column">
-                <span className="stage-badge-large">03</span>
+                <span className="stage-badge-large stage-accent-teal">03</span>
                 <span className="stage-timeframe">Scheduled Appointment</span>
               </div>
               <div className="stage-info-column">
@@ -264,14 +264,14 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondO
                   You and your family meet directly with Dr. Jem Kalathil—either in person at our clinical consultation suite in Kochi or via encrypted video teleconsultation. Dr. Jem translates intricate clinical data into transparent, plain language, reviews surgical alternatives, and answers every question without time pressure.
                 </p>
                 <div className="stage-checklist-inline">
-                  <span className="checklist-item">✓ Direct 1-on-1 Consultation Time</span>
-                  <span className="checklist-item">✓ Transparent, Jargon-Free Clarifications</span>
-                  <span className="checklist-item">✓ Direct Review of Scans on Screen</span>
+                  <span className="checklist-item"><span className="checklist-check-dot" aria-hidden="true">✓</span> Direct 1-on-1 Consultation Time</span>
+                  <span className="checklist-item"><span className="checklist-check-dot" aria-hidden="true">✓</span> Transparent, Jargon-Free Clarifications</span>
+                  <span className="checklist-item"><span className="checklist-check-dot" aria-hidden="true">✓</span> Direct Review of Scans on Screen</span>
                 </div>
               </div>
               <div className="stage-media-thumb">
                 <img
-                  src="/images/clinical_case_review.jpg"
+                  src="/images/clinical_breast_consultation.jpg"
                   alt="Unhurried 1-on-1 Consultation with Dr. Jem Kalathil"
                   className="stage-thumb-img"
                   loading="lazy"
@@ -284,14 +284,17 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondO
             <div className="stage-whatsapp-callout">
               <span className="stage-whatsapp-callout-text">Have questions before your appointment? WhatsApp Our Clinical Desk</span>
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-opinion-whatsapp">
-                <span>💬 WhatsApp Our Clinical Desk</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#25D366" strokeWidth="2.2" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+                <span>WhatsApp Our Clinical Desk</span>
               </a>
             </div>
 
             {/* Stage 4 */}
             <div className="pathway-stage-row">
               <div className="stage-num-column">
-                <span className="stage-badge-large">04</span>
+                <span className="stage-badge-large stage-accent-gold">04</span>
                 <span className="stage-timeframe">Written Delivery</span>
               </div>
               <div className="stage-info-column">
@@ -307,9 +310,9 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondO
                   <em>The Second Opinion Clinical Memorandum is an independent surgical assessment prepared solely for patient education and clinical guidance. It does not establish a formal doctor-patient relationship, replace in-person clinical examination, or constitute a legally binding prescription.</em>
                 </div>
                 <div className="stage-checklist-inline" style={{ marginTop: '1rem' }}>
-                  <span className="checklist-item">✓ Signed Written Clinical Assessment</span>
-                  <span className="checklist-item">✓ Collaborative Respect for Local Doctors</span>
-                  <span className="checklist-item">✓ Dedicated International / Gulf Concierge</span>
+                  <span className="checklist-item"><span className="checklist-check-dot" aria-hidden="true">✓</span> Signed Written Clinical Assessment</span>
+                  <span className="checklist-item"><span className="checklist-check-dot" aria-hidden="true">✓</span> Collaborative Respect for Local Doctors</span>
+                  <span className="checklist-item"><span className="checklist-check-dot" aria-hidden="true">✓</span> Dedicated International / Gulf Concierge</span>
                 </div>
               </div>
               <div className="stage-media-thumb">
@@ -416,7 +419,10 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondO
                 <span>Upload Medical Records &rarr;</span>
               </Button>
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-opinion-whatsapp">
-                <span>💬 WhatsApp Our Clinical Desk</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#25D366" strokeWidth="2.2" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+                <span>WhatsApp Our Clinical Desk</span>
               </a>
             </div>
           </div>

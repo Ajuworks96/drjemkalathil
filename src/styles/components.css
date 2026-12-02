@@ -11341,3 +11341,254 @@ textarea {
     justify-content: space-between;
   }
 }
+
+/* ==========================================================================
+   COLORED CLINICAL ICONS, DISCIPLINE ACCENTS & PEOPLE-FIRST IMAGE FRAMING
+   ========================================================================== */
+.clinical-hero-banner-img,
+.atmospheric-banner-img,
+.protocol-banner-img,
+.subpage-hero-visual-img,
+.interstitial-img,
+.campus-feature-img,
+.context-campus-image,
+.ch1-image,
+.ch2-image {
+  object-position: center 16% !important;
+}
+
+.scenario-card-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.scenario-card-top .scenario-badge {
+  margin-bottom: 0;
+}
+
+.scenario-icon-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #deb972;
+  background: rgba(200, 169, 106, 0.14);
+  border: 1px solid rgba(200, 169, 106, 0.35);
+}
+
+/* Per-Discipline Vivid Clinical Accent Colors */
+.specialty-detailed-chapter.theme-breast .scenario-icon-badge,
+.specialty-detailed-chapter.theme-breast .mini-card-icon {
+  color: #f472b6;
+  background: rgba(244, 114, 182, 0.14);
+  border-color: rgba(244, 114, 182, 0.38);
+}
+
+.specialty-detailed-chapter.theme-breast .eyebrow-dot,
+.specialty-anchor-tab.theme-breast .tab-number {
+  color: #f472b6;
+}
+
+.specialty-detailed-chapter.theme-hipec .scenario-icon-badge,
+.specialty-detailed-chapter.theme-hipec .mini-card-icon {
+  color: #2dd4bf;
+  background: rgba(45, 212, 191, 0.14);
+  border-color: rgba(45, 212, 191, 0.38);
+}
+
+.specialty-detailed-chapter.theme-hipec .eyebrow-dot,
+.specialty-anchor-tab.theme-hipec .tab-number {
+  color: #2dd4bf;
+}
+
+.specialty-detailed-chapter.theme-gynec .scenario-icon-badge,
+.specialty-detailed-chapter.theme-gynec .mini-card-icon {
+  color: #c084fc;
+  background: rgba(192, 132, 252, 0.14);
+  border-color: rgba(192, 132, 252, 0.38);
+}
+
+.specialty-detailed-chapter.theme-gynec .eyebrow-dot,
+.specialty-anchor-tab.theme-gynec .tab-number {
+  color: #c084fc;
+}
+
+.specialty-detailed-chapter.theme-robotic .scenario-icon-badge,
+.specialty-detailed-chapter.theme-robotic .mini-card-icon {
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.14);
+  border-color: rgba(56, 189, 248, 0.38);
+}
+
+.specialty-detailed-chapter.theme-robotic .eyebrow-dot,
+.specialty-anchor-tab.theme-robotic .tab-number {
+  color: #38bdf8;
+}
+
+.specialty-detailed-chapter.theme-general .scenario-icon-badge,
+.specialty-detailed-chapter.theme-general .mini-card-icon {
+  color: #4ade80;
+  background: rgba(74, 222, 128, 0.14);
+  border-color: rgba(74, 222, 128, 0.38);
+}
+
+.specialty-detailed-chapter.theme-general .eyebrow-dot,
+.specialty-anchor-tab.theme-general .tab-number {
+  color: #4ade80;
+}
+
+/* Benchmark Card Header Colored Icons */
+.benchmark-card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.benchmark-icon-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.benchmark-icon-emerald {
+  color: #34d399;
+  background: rgba(52, 211, 153, 0.14);
+  border: 1px solid rgba(52, 211, 153, 0.38);
+}
+
+.benchmark-icon-sky {
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.38);
+}
+
+.benchmark-icon-rose {
+  color: #fb7185;
+  background: rgba(251, 113, 133, 0.14);
+  border: 1px solid rgba(251, 113, 133, 0.38);
+}
+
+/* MDT Tumor Board Colored Specialty Icons */
+.protocol-title-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.protocol-icon-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.protocol-icon-amber {
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.14);
+  border: 1px solid rgba(251, 191, 36, 0.38);
+}
+
+.protocol-icon-teal {
+  color: #2dd4bf;
+  background: rgba(45, 212, 191, 0.14);
+  border: 1px solid rgba(45, 212, 191, 0.38);
+}
+
+.protocol-icon-rose {
+  color: #fb7185;
+  background: rgba(251, 113, 133, 0.14);
+  border: 1px solid rgba(251, 113, 133, 0.38);
+}
+
+.protocol-icon-violet {
+  color: #a78bfa;
+  background: rgba(167, 139, 250, 0.14);
+  border: 1px solid rgba(167, 139, 250, 0.38);
+}
+
+/* Secondary Social CTA & Action Button Icon Color Accents */
+.specialty-social-platform-pill {
+  gap: 8px;
+}
+
+.specialty-social-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-showcase-secondary svg {
+  color: #38bdf8;
+}
+
+/* How It Works & Contact Page Clinical Colored Icons */
+.stage-badge-large.stage-accent-sky {
+  color: #38bdf8;
+  border-color: rgba(56, 189, 248, 0.45);
+  background: rgba(56, 189, 248, 0.12);
+}
+
+.stage-badge-large.stage-accent-violet {
+  color: #a78bfa;
+  border-color: rgba(167, 139, 250, 0.45);
+  background: rgba(167, 139, 250, 0.12);
+}
+
+.stage-badge-large.stage-accent-teal {
+  color: #2dd4bf;
+  border-color: rgba(45, 212, 191, 0.45);
+  background: rgba(45, 212, 191, 0.12);
+}
+
+.stage-badge-large.stage-accent-gold {
+  color: #fbbf24;
+  border-color: rgba(251, 191, 36, 0.45);
+  background: rgba(251, 191, 36, 0.12);
+}
+
+.checklist-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.checklist-check-dot {
+  color: #34d399;
+  font-weight: 700;
+}
+
+.method-icon-wrap.method-icon-sky {
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.12);
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+.method-icon-wrap.method-icon-emerald {
+  color: #25d366;
+  background: rgba(37, 211, 102, 0.12);
+  border-color: rgba(37, 211, 102, 0.35);
+}
+
+.method-icon-wrap.method-icon-amber {
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.12);
+  border-color: rgba(251, 191, 36, 0.35);
+}
+
+.method-icon-wrap.method-icon-teal {
+  color: #2dd4bf;
+  background: rgba(45, 212, 191, 0.12);
+  border-color: rgba(45, 212, 191, 0.35);
+}
