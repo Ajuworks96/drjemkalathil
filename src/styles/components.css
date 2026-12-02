@@ -6428,8 +6428,8 @@
 .text-input,
 .select-input,
 .textarea-input {
-  background: rgba(12, 12, 14, 0.96);
-  border: 1px solid rgba(212, 175, 55, 0.35);
+  background: rgba(14, 2, 4, 0.92);
+  border: 1px solid rgba(212, 175, 55, 0.3);
   border-radius: 6px;
   padding: 13px 18px;
   color: #ffffff;
@@ -6439,18 +6439,13 @@
   width: 100%;
 }
 
-.text-input::placeholder,
-.textarea-input::placeholder {
-  color: rgba(240, 237, 230, 0.65);
-}
-
 .text-input:focus,
 .select-input:focus,
 .textarea-input:focus {
   outline: none;
   border-color: #d4af37;
   box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.25);
-  background: #141416;
+  background: rgba(22, 3, 5, 0.98);
 }
 
 .textarea-input {
@@ -10234,8 +10229,6 @@ textarea {
 
 .evidence-main-title .title-gold-italic {
   color: #c8a96a;
-  -webkit-text-fill-color: #c8a96a;
-  background: none;
   font-style: italic;
 }
 
@@ -10313,6 +10306,7 @@ textarea {
 .modal-dialog .modal-header .modal-header-title {
   color: #ffffff !important;
 }
+
 .modal-dialog .modal-header .modal-header-sub {
   color: #f0ede6 !important;
   opacity: 1 !important;
@@ -10330,18 +10324,6 @@ textarea {
 
 .modal-dialog .form-group {
   margin-bottom: 16px;
-}
-
-.modal-dialog .form-input,
-.modal-dialog .form-select,
-.modal-dialog .form-textarea {
-  color: #141210;
-  background-color: #ffffff;
-}
-
-.modal-dialog .form-input::placeholder,
-.modal-dialog .form-textarea::placeholder {
-  color: #6b655d;
 }
 
 .modal-dialog .form-label {
@@ -10716,4 +10698,646 @@ textarea {
 .return-articles-btn:hover {
   background: #c8a96a;
   color: #0a0a0a;
+}
+
+/* ==========================================================================
+   STANDALONE SIGNED CLINICAL MEMORANDUM TILE (HOME PAGE - NEAR HOW IT WORKS)
+   ========================================================================== */
+.memorandum-highlight-section {
+  background: #0a0a0a;
+  padding: clamp(44px, 5vw, 68px) 0;
+  border-top: 1px solid rgba(200, 169, 106, 0.16);
+  border-bottom: 1px solid rgba(200, 169, 106, 0.16);
+}
+
+.memorandum-standalone-tile {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 28px;
+  padding: clamp(24px, 3vw, 38px) clamp(22px, 3.2vw, 40px);
+  border-radius: 16px;
+  background: linear-gradient(145deg, #131317 0%, #0d0d10 100%);
+  border: 1px solid rgba(200, 169, 106, 0.38);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.memorandum-tile-icon {
+  width: 66px;
+  height: 66px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(200, 169, 106, 0.12);
+  border: 1px solid rgba(200, 169, 106, 0.38);
+  color: #deb972;
+  flex-shrink: 0;
+}
+
+.memorandum-tile-body {
+  min-width: 0;
+}
+
+.memorandum-tile-eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #deb972;
+  margin-bottom: 6px;
+}
+
+.memorandum-tile-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.22rem, 2.2vw, 1.65rem);
+  font-weight: 600;
+  line-height: 1.3;
+  color: #ffffff;
+  margin: 0 0 10px;
+}
+
+.memorandum-tile-desc {
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  line-height: 1.62;
+  color: #e8e3d9 !important;
+  opacity: 1 !important;
+  max-width: 68ch;
+  margin: 0 0 16px;
+}
+
+.memorandum-tile-stamps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.memorandum-stamp {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(200, 169, 106, 0.12);
+  border: 1px solid rgba(200, 169, 106, 0.32);
+  color: #f3dba4;
+  font-family: var(--font-body);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.memorandum-tile-action {
+  flex-shrink: 0;
+}
+
+.memorandum-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 22px;
+  border-radius: 999px;
+  border: 1px solid #deb972;
+  background: #c8a96a;
+  color: #0a0a0a;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.memorandum-action-btn:hover {
+  background: #deb972;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 960px) {
+  .memorandum-standalone-tile {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    align-items: flex-start;
+  }
+
+  .memorandum-tile-icon {
+    width: 54px;
+    height: 54px;
+  }
+}
+
+/* ==========================================================================
+   MID-PAGE SOCIAL MEDIA & CLINICAL REELS SPOTLIGHT (HOME PAGE)
+   ========================================================================== */
+.social-spotlight-section {
+  background: #f3ede3;
+  padding: clamp(56px, 6.5vw, 88px) 0 clamp(64px, 7vw, 96px);
+  border-top: 1px solid rgba(125, 89, 24, 0.2);
+}
+
+.social-spotlight-section .editorial-gold-kicker {
+  color: #7d5918 !important;
+  font-weight: 700;
+}
+
+.social-spotlight-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.social-spotlight-title-col {
+  max-width: 700px;
+}
+
+.social-spotlight-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: #141210 !important;
+  margin: 8px 0 12px;
+}
+
+.social-spotlight-subtitle {
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: #3a342e !important;
+  opacity: 1 !important;
+  margin: 0;
+}
+
+.social-spotlight-nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.social-scroll-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(125, 89, 24, 0.38);
+  background: #ffffff;
+  color: #141210;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.social-scroll-btn:hover {
+  background: #141210;
+  color: #deb972;
+  border-color: #141210;
+}
+
+/* Copyable Visible Handles Strip */
+.social-handles-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.social-handle-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 12px 9px 14px;
+  border-radius: 12px;
+  background: #121215;
+  border: 1px solid rgba(200, 169, 106, 0.36);
+  box-shadow: 0 6px 18px rgba(20, 18, 16, 0.08);
+}
+
+.social-handle-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.social-handle-icon {
+  color: #deb972;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-handle-meta {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.social-handle-platform {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #deb972;
+}
+
+.social-handle-text {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #ffffff;
+  user-select: all;
+}
+
+.social-handle-link:hover .social-handle-text {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.social-copy-btn {
+  border-radius: 999px;
+  border: 1px solid rgba(200, 169, 106, 0.42);
+  background: rgba(200, 169, 106, 0.14);
+  color: #f5dfb0;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 5px 11px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.social-copy-btn:hover {
+  background: #c8a96a;
+  color: #0a0a0a;
+}
+
+.social-copy-btn.copied {
+  background: rgba(34, 197, 94, 0.22);
+  border-color: rgba(74, 222, 128, 0.6);
+  color: #ccfbe0;
+}
+
+/* Horizontal Scroll Card Track */
+.social-carousel-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 14px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(125, 89, 24, 0.45) rgba(125, 89, 24, 0.08);
+}
+
+.social-carousel-track::-webkit-scrollbar {
+  height: 7px;
+}
+
+.social-carousel-track::-webkit-scrollbar-track {
+  background: rgba(125, 89, 24, 0.08);
+  border-radius: 999px;
+}
+
+.social-carousel-track::-webkit-scrollbar-thumb {
+  background: rgba(125, 89, 24, 0.45);
+  border-radius: 999px;
+}
+
+.social-feed-card {
+  flex: 0 0 328px;
+  max-width: 328px;
+  scroll-snap-align: start;
+  background: #ffffff;
+  border: 1px solid rgba(125, 89, 24, 0.24);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 28px rgba(20, 18, 16, 0.07);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.social-feed-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(125, 89, 24, 0.5);
+  box-shadow: 0 16px 34px rgba(20, 18, 16, 0.11);
+}
+
+.social-card-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: #0d0d10;
+  overflow: hidden;
+}
+
+.social-youtube-iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.social-thumbnail-trigger {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #0d0d10;
+  cursor: pointer;
+  display: block;
+}
+
+.social-thumbnail-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.social-thumbnail-trigger:hover .social-thumbnail-img {
+  transform: scale(1.03);
+}
+
+.social-thumbnail-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 10, 12, 0.08) 0%, rgba(10, 10, 12, 0.55) 100%);
+  pointer-events: none;
+}
+
+.social-play-badge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: rgba(200, 169, 106, 0.94);
+  color: #0a0a0a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 3px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.social-thumbnail-trigger:hover .social-play-badge {
+  transform: translate(-50%, -50%) scale(1.07);
+  background: #ffffff;
+}
+
+.social-media-handle-tag {
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(10, 10, 12, 0.88);
+  border: 1px solid rgba(200, 169, 106, 0.35);
+  color: #f5dfb0;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.social-static-poster {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 18px 20px;
+  background: linear-gradient(145deg, #121215 0%, #211a10 100%);
+  color: #ffffff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(200, 169, 106, 0.26);
+  overflow: hidden;
+}
+
+.social-static-poster-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  z-index: 1;
+}
+
+.social-static-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-body);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #f5dfb0;
+}
+
+.social-static-arrow {
+  color: #deb972;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.social-static-monogram {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-display);
+  font-size: 3.1rem;
+  font-weight: 700;
+  color: rgba(222, 185, 114, 0.16);
+  letter-spacing: -0.02em;
+  pointer-events: none;
+}
+
+.social-static-handle-display {
+  z-index: 1;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(200, 169, 106, 0.34);
+  align-self: flex-start;
+}
+
+.social-card-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.social-card-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7d5918 !important;
+}
+
+.social-card-title {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.38;
+  color: #141210 !important;
+  margin: 8px 0 8px;
+}
+
+.social-card-summary {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  line-height: 1.56;
+  color: #3d3730 !important;
+  opacity: 1 !important;
+  margin: 0 0 16px;
+  flex: 1;
+}
+
+.social-card-footer {
+  padding-top: 12px;
+  border-top: 1px solid rgba(125, 89, 24, 0.15);
+}
+
+.social-card-ext-link {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #7d5918 !important;
+  text-decoration: none;
+}
+
+.social-card-ext-link:hover {
+  color: #141210 !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .social-spotlight-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .social-feed-card {
+    flex: 0 0 290px;
+    max-width: 290px;
+  }
+}
+
+@media (max-width: 480px) {
+  .social-handle-pill {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .social-feed-card {
+    flex: 0 0 272px;
+    max-width: 272px;
+  }
+}
+
+/* ==========================================================================
+   CLINICAL AREAS SECONDARY EDUCATIONAL SOCIAL CTA
+   ========================================================================== */
+.specialty-social-secondary-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 16px 22px;
+  margin: 0 0 36px;
+  border-radius: 12px;
+  background: rgba(200, 169, 106, 0.06);
+  border: 1px solid rgba(200, 169, 106, 0.24);
+  flex-wrap: wrap;
+}
+
+.specialty-social-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.specialty-social-platform-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 11px;
+  border-radius: 6px;
+  background: rgba(200, 169, 106, 0.14);
+  border: 1px solid rgba(200, 169, 106, 0.34);
+  color: #f3dba4;
+  font-family: var(--font-body);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.specialty-social-handle-text {
+  user-select: all;
+}
+
+.specialty-social-kicker {
+  font-family: var(--font-body);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #e8e4dc;
+}
+
+.specialty-social-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  border-radius: 999px;
+  border: 1px solid rgba(200, 169, 106, 0.45);
+  color: #f3dba4;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.specialty-social-link-btn:hover {
+  background: #c8a96a;
+  border-color: #c8a96a;
+  color: #0a0a0a;
+}
+
+@media (max-width: 768px) {
+  .specialty-social-secondary-cta {
+    padding: 15px 16px;
+  }
+
+  .specialty-social-link-btn {
+    width: 100%;
+    justify-content: space-between;
+  }
 }

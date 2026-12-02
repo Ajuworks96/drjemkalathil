@@ -5,9 +5,11 @@ import { ClinicalChaptersSection } from '../components/ClinicalChaptersSection';
 import { EditorialBreathingTransition } from '../components/EditorialBreathingTransition';
 import { SecondOpinionMonumentSection } from '../components/SecondOpinionMonumentSection';
 import { PatientPathwayJourney } from '../components/PatientPathwayJourney';
+import { ClinicalMemorandumSection } from '../components/ClinicalMemorandumSection';
 import { DocumentTeaserSection } from '../components/DocumentTeaserSection';
 import { SurgeonEditorialProfile } from '../components/SurgeonEditorialProfile';
 import { GulfRouteMinimal } from '../components/GulfRouteMinimal';
+import { SocialMediaSpotlightSection } from '../components/SocialMediaSpotlightSection';
 import { PatientReviewsSection } from '../components/PatientReviewsSection';
 import { ClinicalClarificationsAccordion } from '../components/ClinicalClarificationsAccordion';
 import { PhysiciansDarkEditorial } from '../components/PhysiciansDarkEditorial';
@@ -38,6 +40,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onRequestSecondOpinion }) =>
       {/* 05. CLINICAL PATHWAY: HOW IT WORKS (HORIZONTAL PROGRESSIVE LINE) */}
       <PatientPathwayJourney />
 
+      {/* 05B. STANDALONE DELIVERABLE HIGHLIGHT: SIGNED CLINICAL MEMORANDUM */}
+      <ClinicalMemorandumSection onRequestSecondOpinion={() => onRequestSecondOpinion()} />
+
       {/* 06. MEDICAL DOCUMENT EXPERIENCE: CLEAN TEASER */}
       <DocumentTeaserSection onRequestSecondOpinion={() => onRequestSecondOpinion()} />
 
@@ -46,6 +51,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onRequestSecondOpinion }) =>
 
       {/* 08. GULF & REGIONAL PATIENTS: HORIZONTAL GEOGRAPHIC ROUTE */}
       <GulfRouteMinimal onRequestSecondOpinion={() => onRequestSecondOpinion()} />
+
+      {/* 08A. OFFICIAL CHANNELS & CLINICAL REELS (VISIBLE HANDLES & YOUTUBE EMBEDS) */}
+      <SocialMediaSpotlightSection />
 
       {/* 08B. PATIENT EXPERIENCES & VERIFIED TESTIMONIALS (DYNAMIC FROM WORDPRESS) */}
       <PatientReviewsSection />

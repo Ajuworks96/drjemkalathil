@@ -18,6 +18,14 @@ interface SpecialtySectionDef {
   description: string;
   imageSrc: string;
   imageCaptionBadge: string;
+  quote: string;
+  socialCta: {
+    platform: 'youtube' | 'instagram' | 'facebook';
+    handle: string;
+    kicker: string;
+    label: string;
+    url: string;
+  };
   procedures: Array<{ title: string; desc: string }>;
   scenarios: Array<{ badge: string; title: string; text: string }>;
   benchmarks: {
@@ -104,6 +112,15 @@ const SPECIALTY_SECTIONS: SpecialtySectionDef[] = [
         desc: 'Performed at the time of axillary surgery to prevent chronic lymphoedema before it begins.',
       },
     ],
+    quote:
+      'In oncological surgery, the microscopic margin is everything. Preserving anatomy is only meaningful when curative disease clearance is absolute.',
+    socialCta: {
+      platform: 'youtube',
+      handle: '@Dr.JemKalathil',
+      kicker: 'BREAST & EARLY DETECTION BRIEFING',
+      label: 'Watch: “A painless lump is often the most dangerous one.” on YouTube',
+      url: 'https://www.youtube.com/shorts/fgyCQD1N67Q',
+    },
   },
   {
     id: 'hipec',
@@ -164,6 +181,15 @@ const SPECIALTY_SECTIONS: SpecialtySectionDef[] = [
         desc: 'Specialized complete mucinous disease clearance transforming historically fatal presentations into long-term disease control.',
       },
     ],
+    quote:
+      'Peritoneal spread is not a single diagnosis to dismiss; complete cytoreduction under structured PCI staging separates palliative assumption from potential disease control.',
+    socialCta: {
+      platform: 'youtube',
+      handle: '@Dr.JemKalathil',
+      kicker: 'COLORECTAL HEALTH & ONCOLOGY SCIENCE',
+      label: 'Watch: Colorectal Health & Charcoal Grilling Science Explainer on YouTube',
+      url: 'https://www.youtube.com/shorts/R1h642c26IM',
+    },
   },
   {
     id: 'gynec',
@@ -224,6 +250,15 @@ const SPECIALTY_SECTIONS: SpecialtySectionDef[] = [
         desc: 'Curative multi-visceral resection for radiation-recurrent central pelvic malignancy.',
       },
     ],
+    quote:
+      'Curative clearance in pelvic malignancy demands equal respect for radical cytoreduction and the autonomic nerves that govern post-operative quality of life.',
+    socialCta: {
+      platform: 'youtube',
+      handle: '@Dr.JemKalathil',
+      kicker: 'HEREDITARY & OVARIAN SURVEILLANCE',
+      label: 'Watch: “Having cancer in the family doesn’t mean inheriting a diagnosis.” on YouTube',
+      url: 'https://www.youtube.com/shorts/ppMgvJWdpPE',
+    },
   },
   {
     id: 'robotic',
@@ -284,6 +319,15 @@ const SPECIALTY_SECTIONS: SpecialtySectionDef[] = [
         desc: 'Extensive lymphatic basin clearance with minimized risk of obturator or femoral nerve injury.',
       },
     ],
+    quote:
+      'Robotic instruments do not replace surgical judgment — 3D stereoscopic magnification allows an experienced oncologist to hold tighter anatomical planes inside the deep pelvis.',
+    socialCta: {
+      platform: 'instagram',
+      handle: '@dr.jemkalathil',
+      kicker: 'INSTAGRAM CLINICAL REELS',
+      label: 'Explore Surgical Oncology Insights & Reels on @dr.jemkalathil',
+      url: 'https://www.instagram.com/dr.jemkalathil/',
+    },
   },
   {
     id: 'general',
@@ -344,6 +388,15 @@ const SPECIALTY_SECTIONS: SpecialtySectionDef[] = [
         desc: 'Micro-dissection of the recurrent laryngeal nerve and parathyroid auto-transplantation.',
       },
     ],
+    quote:
+      'In sarcoma and multi-visceral resections, respecting the unbroken muscular envelope and vascular plane is what prevents local recurrence while sparing limb function.',
+    socialCta: {
+      platform: 'facebook',
+      handle: 'fb.com/drjemkalathil',
+      kicker: 'PUBLIC ONCOLOGY BRIEFINGS',
+      label: 'Follow Evidence-Based Cancer Guidance on Facebook (drjemkalathil)',
+      url: 'https://www.facebook.com/drjemkalathil',
+    },
   },
 ];
 
@@ -610,7 +663,7 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
                 <div className="surgeon-quote-monument" style={{ marginBottom: '40px' }}>
                   <div className="quote-mark" aria-hidden="true">“</div>
                   <p className="quote-text">
-                    “In oncological surgery, the microscopic margin is everything. Preserving anatomy is only meaningful when curative disease clearance is absolute.”
+                    “{spec.quote}”
                   </p>
                   <div className="quote-author-row">
                     <span className="quote-author-name">Dr. Jem Kalathil</span>
@@ -711,6 +764,31 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
                     </div>
                   </div>
                 )}
+
+                {/* Secondary Educational Social Call-to-Action */}
+                <div className="specialty-social-secondary-cta">
+                  <div className="specialty-social-left">
+                    <span className="specialty-social-platform-pill">
+                      {spec.socialCta.platform === 'youtube' ? 'YouTube' : spec.socialCta.platform === 'instagram' ? 'Instagram' : 'Facebook'}
+                      {' · '}
+                      <span className="specialty-social-handle-text">{spec.socialCta.handle}</span>
+                    </span>
+                    <span className="specialty-social-kicker">{spec.socialCta.kicker}</span>
+                  </div>
+                  <a
+                    href={spec.socialCta.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="specialty-social-link-btn"
+                    onClick={() => trackCtaClick(`clinical_social_${spec.id}`, spec.socialCta.label)}
+                  >
+                    <span>{spec.socialCta.label}</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7" />
+                      <polyline points="7 7 17 7 17 17" />
+                    </svg>
+                  </a>
+                </div>
 
                 {/* Thin gold separation line between specialty sections */}
                 <div className="specialty-gold-separator" aria-hidden="true" />
