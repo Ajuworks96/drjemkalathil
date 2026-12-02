@@ -972,7 +972,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettingsData = {
   doctorCredentials: 'MS, FRCS (Edin)',
   doctorRole: 'Surgical Oncologist',
   experienceYears: '30+',
-  secretaryPhone: '+91 484 669 9999',
+  secretaryPhone: '+91 99955 77697',
   whatsappPhone: '+91 949 771 2345',
   consultationEmail: 'surgical.oncology@asterhospital.com',
   clinicAddress: 'Aster Medcity, Cheranallur, Kochi, Kerala 682027, India',
@@ -1102,12 +1102,17 @@ export async function fetchSiteSettings(): Promise<SiteSettingsData> {
     const trimmed = val.trim();
     return /^https?:\/\/[^/]+\/[^/]+/.test(trimmed) ? trimmed : fallback;
   };
+  const rawSecretaryPhone = typeof acf.secretary_phone === 'string' ? acf.secretary_phone.trim() : '';
+  const secretaryPhone =
+    rawSecretaryPhone && !rawSecretaryPhone.replace(/\D/g, '').endsWith('4846699999')
+      ? rawSecretaryPhone
+      : DEFAULT_SITE_SETTINGS.secretaryPhone;
   return {
     doctorName: acf.doctor_name || DEFAULT_SITE_SETTINGS.doctorName,
     doctorCredentials: 'MS, FRCS (Edin)',
     doctorRole: 'Surgical Oncologist',
     experienceYears: acf.experience_years || DEFAULT_SITE_SETTINGS.experienceYears,
-    secretaryPhone: acf.secretary_phone || DEFAULT_SITE_SETTINGS.secretaryPhone,
+    secretaryPhone,
     whatsappPhone: acf.whatsapp_phone || DEFAULT_SITE_SETTINGS.whatsappPhone,
     consultationEmail: acf.consultation_email || DEFAULT_SITE_SETTINGS.consultationEmail,
     clinicAddress: acf.clinic_address || DEFAULT_SITE_SETTINGS.clinicAddress,

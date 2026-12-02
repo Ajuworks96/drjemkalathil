@@ -14,7 +14,7 @@ export const CLINICAL_DOCTOR_INFO = {
     'Advanced Surgical Oncology Training & Observerships in United Kingdom, Italy & Singapore',
     'Lead Principal Investigator on Clinical Trials, Aster Clinical Research Centre',
   ],
-  secretaryPhone: '+91 484 669 9999',
+  secretaryPhone: '+91 99955 77697',
   clinicalDeskPhone: '+91 949 771 2345',
   whatsappCoordinator: '+91 949 771 2345',
   email: 'surgical.oncology@asterhospital.com',
