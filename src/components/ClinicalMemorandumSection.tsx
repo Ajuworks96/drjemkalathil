@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { trackCtaClick } from '../utils/analytics';
 
 interface ClinicalMemorandumSectionProps {
@@ -37,7 +38,7 @@ export const ClinicalMemorandumSection: React.FC<ClinicalMemorandumSectionProps>
             </p>
             <div className="memorandum-tile-stamps" role="list" aria-label="Clinical memorandum attributes">
               <span className="memorandum-stamp" role="listitem">
-                Signed · MS, FRCS (Edin)
+                Signed · MS, FRCS (Edin) · UICC Fellow
               </span>
               <span className="memorandum-stamp" role="listitem">
                 Written Operative &amp; Staging Clarity
@@ -45,6 +46,15 @@ export const ClinicalMemorandumSection: React.FC<ClinicalMemorandumSectionProps>
               <span className="memorandum-stamp" role="listitem">
                 NMC-Compliant Educational Opinion
               </span>
+            </div>
+            <div className="memorandum-link-row">
+              <Link
+                to="/patient-journey#memorandum"
+                className="memorandum-read-link"
+                onClick={() => trackCtaClick('memorandum_tile_read', 'Read the Memorandum')}
+              >
+                A formal clinical commitment to every patient — read the memorandum &rarr;
+              </Link>
             </div>
           </div>
 

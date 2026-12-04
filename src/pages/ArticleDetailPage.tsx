@@ -61,7 +61,7 @@ export const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ onRequestS
       headline: post.title,
       description: post.seo?.description || post.excerpt.replace(/<[^>]+>/g, '').trim(),
       datePublished: post.date,
-      image: post.featuredImage || 'https://drjemkalathil.vercel.app/images/clinical_breast_consultation.jpg',
+      image: post.featuredImage || 'https://jemkalathil.com/images/dr_jem_banner.jpg',
       author: {
         '@type': 'Physician',
         name: post.authorName || 'Dr. Jem Kalathil',
@@ -152,13 +152,7 @@ export const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ onRequestS
           )}
 
           <div className="article-author-byline">
-            <img
-              src="/images/dr_jem_kalathil.jpg"
-              alt="Dr. Jem Kalathil"
-              className="byline-avatar"
-              width="50"
-              height="50"
-            />
+            <span className="author-monogram-avatar" aria-hidden="true">JK</span>
             <div className="byline-details">
               <span className="byline-name">{post.authorName}</span>
               <span className="byline-title">
@@ -216,11 +210,7 @@ export const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ onRequestS
 
               {/* Dr. Jem Kalathil Signature Card */}
               <div className="article-signature-card">
-                <img
-                  src="/images/dr_jem_kalathil.jpg"
-                  alt="Dr. Jem Kalathil"
-                  className="signature-avatar"
-                />
+                <span className="author-monogram-avatar author-monogram-avatar-lg" aria-hidden="true">JK</span>
                 <div className="signature-info">
                   <span className="signature-badge">AUTHORED PERSPECTIVE</span>
                   <h4 className="signature-doctor-name">Dr. Jem Kalathil</h4>

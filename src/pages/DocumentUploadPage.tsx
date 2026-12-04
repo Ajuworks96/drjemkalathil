@@ -226,6 +226,24 @@ export const DocumentUploadPage: React.FC = () => {
             </div>
           ) : (
             <div className="upload-wizard-container">
+              {/* What to Send: 3-Line Guidance Card (Always Visible Above Steps) */}
+              <div className="what-to-send-box what-to-send-upload" aria-label="What documents to send">
+                <div className="what-to-send-header">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <polyline points="14 2 14 8 20 8" />
+                    <line x1="9" y1="13" x2="15" y2="13" />
+                    <line x1="9" y1="17" x2="13" y2="17" />
+                  </svg>
+                  <span>WHAT TO SEND · ACCEPTED FORMATS &amp; REQUIRED RECORDS</span>
+                </div>
+                <ul className="what-to-send-lines">
+                  <li><strong>Required Documents:</strong> Pathology &amp; biopsy reports (IHC markers), imaging CDs / scans (PET-CT, MRI, CT), and prior operative or discharge notes.</li>
+                  <li><strong>Accepted Formats:</strong> Upload PDF, JPG, PNG, HEIC, or DOCX files (up to 15 MB per file); for 2 GB+ imaging CDs / DICOM studies, paste a Google Drive, WeTransfer, or Dropbox link in Step 3.</li>
+                  <li><strong>Need Help Uploading?</strong> Send your scanned reports directly on WhatsApp to <strong>+91 949 771 2345</strong> quoting the patient&apos;s full name.</li>
+                </ul>
+              </div>
+
               {/* Wizard Step Navigation Indicator */}
               <div className="dossier-wizard-nav" role="navigation" aria-label="Upload Steps">
                 <button

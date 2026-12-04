@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import { Button } from '../components/Button';
 import { CLINICAL_DOCTOR_INFO } from '../constants/content';
 import { useSiteContent } from '../context/SiteContentContext';
@@ -66,9 +67,19 @@ const DOSSIER_CHECKLIST: ChecklistItem[] = [
 
 export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondOpinion }) => {
   const { patientJourneyPage, siteSettings } = useSiteContent();
+  const location = useLocation();
   const [checkedIds, setCheckedIds] = useState<Record<string, boolean>>({
     pathology: true,
   });
+
+  useEffect(() => {
+    if (location.hash === '#memorandum') {
+      const target = document.getElementById('memorandum');
+      if (target) {
+        setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'center' }), 100);
+      }
+    }
+  }, [location.hash]);
 
   useEffect(() => {
     if (patientJourneyPage.seo?.title) {
@@ -140,8 +151,8 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondO
 
           <div className="subpage-hero-visual-card">
             <img
-              src="/images/clinical_breast_consultation.jpg"
-              alt="Surgical oncologist reviewing imaging records calmly with patient and family"
+              src="/images/clinical_gynec_specialists.jpg"
+              alt="Surgical oncology specialists conducting diagnostic imaging and pathology evaluation"
               className="subpage-hero-visual-img"
               loading="eager"
             />
@@ -184,12 +195,11 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondO
                 </div>
               </div>
               <div className="stage-media-thumb">
-                <img
-                  src="/images/clinical_kochi_welcome_desk.jpg"
-                  alt="Clinical Intake Desk and Medical Records Triage with patients"
-                  className="stage-thumb-img"
-                  loading="lazy"
-                />
+                <div className="stage-panel-thumb">
+                  <span className="stage-panel-kicker">TRIAGE &amp; INTAKE</span>
+                  <span className="stage-panel-title">Chronological Clinical Dossier</span>
+                  <span className="stage-panel-meta">Biopsy · DICOM · Notes</span>
+                </div>
                 <span className="stage-thumb-caption">Clinical Intake Desk</span>
               </div>
             </div>
@@ -292,7 +302,7 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondO
             </div>
 
             {/* Stage 4 */}
-            <div className="pathway-stage-row">
+            <div id="memorandum" className="pathway-stage-row">
               <div className="stage-num-column">
                 <span className="stage-badge-large stage-accent-gold">04</span>
                 <span className="stage-timeframe">Written Delivery</span>
@@ -316,12 +326,11 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onRequestSecondO
                 </div>
               </div>
               <div className="stage-media-thumb">
-                <img
-                  src="/images/dr_jem_kalathil.jpg"
-                  alt="Dr. Jem Kalathil Formal Clinical Assessment & Signed Memorandum"
-                  className="stage-thumb-img"
-                  loading="lazy"
-                />
+                <div className="stage-panel-thumb stage-panel-memorandum">
+                  <span className="stage-panel-kicker">WRITTEN DELIVERABLE</span>
+                  <span className="stage-panel-title">Signed Clinical Memorandum</span>
+                  <span className="stage-panel-meta">Dr. Jem Kalathil · MS, FRCS (Edin) · UICC Fellow</span>
+                </div>
               </div>
             </div>
           </div>

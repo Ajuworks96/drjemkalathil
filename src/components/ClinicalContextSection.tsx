@@ -62,17 +62,32 @@ export const ClinicalContextSection: React.FC = () => {
             </div>
           </div>
 
-          {/* Right Column: Architectural Photography */}
+          {/* Right Column: Architectural Clinical Standards Panel */}
           <div className="context-visual-col">
-            <div className="context-image-wrapper">
-              <img
-                src="/images/clinical_kochi_welcome_desk.jpg"
-                alt="Clinical surgical oncology coordination lounge welcoming patients along the Cheranallur backwaters in Kochi"
-                className="context-campus-image"
-              />
+            <div className="context-editorial-panel">
+              <div className="context-panel-header">
+                <span className="context-panel-tag">CLINICAL CONSULTATION SETTING · KOCHI, KERALA</span>
+                <h3 className="context-panel-title">Multidisciplinary Infrastructure Supporting Complex Surgical Oncology</h3>
+              </div>
+
+              <div className="context-panel-metrics">
+                <div className="context-panel-metric">
+                  <span className="c-metric-num">HIPEC · CRS</span>
+                  <span className="c-metric-label">Heated Intraperitoneal Perfusion &amp; Sugarbaker Cytoreduction</span>
+                </div>
+                <div className="context-panel-metric">
+                  <span className="c-metric-num">da Vinci Xi</span>
+                  <span className="c-metric-label">3D Magnified Robotic Pelvic &amp; GI Oncological Suites</span>
+                </div>
+                <div className="context-panel-metric">
+                  <span className="c-metric-num">JCI Standard</span>
+                  <span className="c-metric-label">Dedicated Surgical ICU &amp; Frozen-Section Onco-Pathology</span>
+                </div>
+              </div>
+
               <div className="context-caption-strip">
-                <span className="caption-tag">CLINICAL CONSULTATION SETTING · KOCHI, KERALA</span>
-                <span className="caption-sub">A serene waterfront clinical base supporting multidisciplinary surgical oncology care</span>
+                <span className="caption-tag">ASTER MEDCITY · CHERANALLUR, KOCHI</span>
+                <span className="caption-sub">A serene waterfront hospital location supporting international and domestic patients</span>
               </div>
             </div>
           </div>

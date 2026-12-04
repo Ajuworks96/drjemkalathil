@@ -62,7 +62,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Breast Oncology',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 5,
-    featuredImage: '/images/clinical_breast_consultation.jpg',
+    featuredImage: '',
     seo: {
       title: 'Oncoplastic Breast Surgery in Kerala | Dr. Jem Kalathil',
       description:
@@ -87,7 +87,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Surgical Options',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 7,
-    featuredImage: '/images/clinical_hipec_team.jpg',
+    featuredImage: '',
     seo: {
       title: 'HIPEC Surgery & Cytoreduction in Kochi | Dr. Jem Kalathil',
       description:
@@ -116,7 +116,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Second Opinions',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 4,
-    featuredImage: '/images/clinical_mdt_tumor_board.jpg',
+    featuredImage: '',
     seo: {
       title: 'Cancer Second Opinion in Kochi, Kerala | Dr. Jem Kalathil',
       description:
@@ -144,7 +144,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Surgical Options',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 6,
-    featuredImage: '/images/clinical_general_sarcoma_team.jpg',
+    featuredImage: '',
     seo: {
       title: 'Robotic Cancer Surgery in Kochi | Dr. Jem Kalathil',
       description:
@@ -174,7 +174,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Understanding Your Diagnosis',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 5,
-    featuredImage: '/images/clinical_mdt_tumor_board.jpg',
+    featuredImage: '',
     seo: {
       title: 'Understanding Cancer Staging | Dr. Jem Kalathil',
       description:
@@ -202,7 +202,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Understanding Your Diagnosis',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 6,
-    featuredImage: '/images/clinical_breast_consultation.jpg',
+    featuredImage: '',
     seo: {
       title: 'Decoding Your Oncology Pathology Report | Dr. Jem Kalathil',
       description:
@@ -227,7 +227,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Surgical Options',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 6,
-    featuredImage: '/images/clinical_general_sarcoma_team.jpg',
+    featuredImage: '',
     seo: {
       title: 'Laparoscopic vs Open Cancer Surgery | Dr. Jem Kalathil',
       description:
@@ -252,7 +252,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Surgical Options',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 7,
-    featuredImage: '/images/clinical_gynec_specialists.jpg',
+    featuredImage: '',
     seo: {
       title: 'Cytoreductive Surgery Patient Guide | Dr. Jem Kalathil',
       description:
@@ -280,7 +280,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Before & After Surgery',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 5,
-    featuredImage: '/images/clinical_mdt_tumor_board.jpg',
+    featuredImage: '',
     seo: {
       title: 'Pre-Surgical Oncology Checklist | Dr. Jem Kalathil',
       description:
@@ -307,7 +307,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Before & After Surgery',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 5,
-    featuredImage: '/images/clinical_breast_consultation.jpg',
+    featuredImage: '',
     seo: {
       title: 'First 72 Hours After Abdominal Cancer Surgery | Dr. Jem Kalathil',
       description:
@@ -336,7 +336,7 @@ export const FALLBACK_ARTICLES: WPPost[] = [
     categoryName: 'Second Opinions',
     authorName: 'Dr. Jem Kalathil',
     readTimeMinutes: 6,
-    featuredImage: '/images/dr_jem_kalathil.jpg',
+    featuredImage: '',
     seo: {
       title: 'Questions to Ask Before Cancer Surgery | Dr. Jem Kalathil',
       description:
@@ -657,72 +657,27 @@ export const DEFAULT_GALLERY_ITEMS: GalleryItem[] = [
     title: 'Compassionate Consultation Suite',
     category: 'consultations',
     categoryLabel: 'Patient Care & Consultation',
-    imageSrc: '/images/clinical_breast_consultation.jpg',
+    imageSrc: '/images/when_hope_seems_lost.jpg',
     imageAlt: 'Surgical oncology consultation suite with physician discussing imaging with patient and family',
     description: 'Providing patients and families with unhurried clarity, high-resolution scan reviews, and compassionate clinical guidance when choices seem daunting.',
   },
   {
     id: 'dr-jem-portrait',
-    title: 'Dr. Jem Kalathil · MS, FRCS (Edin)',
+    title: 'Dr. Jem Kalathil · MS, FRCS (Edin) · UICC Fellow',
     category: 'leadership',
     categoryLabel: 'Surgical Leadership',
-    imageSrc: '/images/dr_jem_kalathil.jpg',
+    imageSrc: '/images/dr_jem_kalathil_gold_tie.jpg',
     imageAlt: 'Dr. Jem Kalathil, Surgical Oncologist',
     description: 'Three decades of dedicated surgical oncology practice, pioneering oncoplastic breast conservation and cytoreductive HIPEC in Kerala and South Asia.',
   },
   {
-    id: 'campus-environment',
-    title: 'Patient Coordination Lounge, Kochi',
-    category: 'campus',
-    categoryLabel: 'Clinical Location · Kochi',
-    imageSrc: '/images/clinical_kochi_welcome_desk.jpg',
-    imageAlt: 'Clinical coordination lounge welcoming oncology patients overlooking Kerala backwaters in Kochi',
-    description: 'A calm clinical consultation setting along the serene Cheranallur backwaters, Kochi — supporting families before complex surgical care.',
-  },
-  {
-    id: 'mdt-case-review',
-    title: 'Multidisciplinary Tumor Board (MDT) Review',
-    category: 'consultations',
-    categoryLabel: 'Clinical Review',
-    imageSrc: '/images/clinical_mdt_tumor_board.jpg',
-    imageAlt: 'Multidisciplinary oncology tumor board physicians reviewing imaging and treatment protocols together',
-    description: 'Cross-verifying histological staging, resection boundaries, and multimodal sequencing among surgical, medical, and radiation oncology specialists.',
-  },
-  {
-    id: 'robotic-oncology-suite',
-    title: 'Advanced daVinci Robotic Oncology Suite',
-    category: 'surgical',
-    categoryLabel: 'Surgical Technology',
-    imageSrc: '/images/robotic_oncology_frontier.jpg',
-    imageAlt: 'Surgical oncologist and surgical team operating robotic oncology console for minimally invasive resections',
-    description: 'Enabling sub-millimeter precision, 3D magnified visualization, and minimal tissue trauma for pelvic, gastrointestinal, and retroperitoneal cancers.',
-  },
-  {
-    id: 'quaternary-theatre',
-    title: 'Quaternary Cytoreductive Perfusion Theatre',
-    category: 'surgical',
-    categoryLabel: 'Surgical Technology',
-    imageSrc: '/images/clinical_hipec_team.jpg',
-    imageAlt: 'Specialized surgical team preparing cytoreductive surgery and heated intraperitoneal chemotherapy',
-    description: 'Engineered specifically for extended cytoreductive peritonectomy and continuous 42°C Hyperthermic Intraperitoneal Chemotherapy (HIPEC) perfusions.',
-  },
-  {
-    id: 'frozen-section-suite',
-    title: 'Specialist Diagnostic & Margin Assessment Suite',
-    category: 'surgical',
-    categoryLabel: 'Surgical Technology',
-    imageSrc: '/images/clinical_gynec_specialists.jpg',
-    imageAlt: 'Surgical oncology specialists reviewing pelvic and oncological scans together',
-    description: 'Collaborative radiological and frozen-section margin validation to safeguard complete tumour clearance during surgery.',
-  },
-  {
     id: 'dedicated-patient-care',
-    title: 'Second Opinion Clinical Evaluation',
+    title: 'Hope & Clarity in Surgical Oncology',
     category: 'consultations',
     categoryLabel: 'Patient Care & Consultation',
-    imageSrc: '/images/clinical_areas_hero_team.jpg',
-    imageAlt: 'Surgical oncology specialist team conducting collaborative case evaluation',
-    description: 'Offering objective, calm second opinions to confirm diagnoses, verify resectability, and avoid unnecessary total mastectomies or premature palliative conclusions.',
+    imageSrc: '/images/dr_jem_banner.jpg',
+    imageAlt: 'Dr. Jem Kalathil — Hope and Clarity in Cancer Care overview banner',
+    description: 'Offering objective, calm cancer second opinions in Kerala to confirm diagnoses, verify resectability, and avoid premature radical conclusions.',
   },
 ];
 
@@ -762,7 +717,7 @@ export async function fetchGalleryItems(): Promise<GalleryItem[]> {
         featuredMedia?.source_url ||
         post.jetpack_featured_media_url ||
         DEFAULT_GALLERY_ITEMS[idx % DEFAULT_GALLERY_ITEMS.length]?.imageSrc ||
-        '/images/clinical_areas_hero_team.jpg';
+        '/images/dr_jem_banner.jpg';
 
       const title = post.title?.rendered?.replace(/<[^>]+>/g, '').trim() || 'Clinical Infrastructure';
       const description =
@@ -1004,7 +959,7 @@ export interface HomePageData {
 export const DEFAULT_HOMEPAGE_DATA: HomePageData = {
   heroHeadline: 'When surgical oncology demands indisputable clarity.',
   heroSubheadline:
-    'Three decades of specialised surgical oncology —Advanced breast cancer care focussing on conservation and oncoplasty, HIPEC and cytoreduction, and robotic precision surgery for colorectal and gynaecological cancers. Evidence-based second opinions for patients across Kerala, India, and the Gulf.',
+    'Three decades of specialised surgical oncology — oncoplastic breast surgery in Kochi focused on organ preservation, cytoreduction surgery in India with HIPEC for peritoneal surface malignancy in Kerala, and robotic precision surgery. Calm, evidence-based cancer second opinions in Kerala for patients across India and the Gulf.',
   specialty1Title: 'Breast Cancer & Oncoplastic Surgery',
   specialty1Subtitle: 'Organ Preservation & Reconstruction',
   specialty2Title: 'Advanced HIPEC & CRS',
@@ -1018,7 +973,7 @@ export const DEFAULT_HOMEPAGE_DATA: HomePageData = {
   editorialBodyProse:
     'Yet in thirty years of specialized surgical oncology, we know that taking 3 to 5 days to confirm histological receptors, re-examine scan boundaries, and explore organ preservation does not compromise curative outcomes. It protects both life and enduring dignity.',
   surgeonProfileBio:
-    'Trained in the United Kingdom, Italy, Singapore and India, including a UICC Fellowship in Milan under Professor Umberto Veronesi, he was formerly Additional Professor of Surgical Oncology at the Regional Cancer Centre, Thiruvananthapuram, and Former Senior Consultant, Breast Unit, Royal Hospital, Muscat. Lead Principal Investigator on clinical trials.',
+    'Trained in the United Kingdom, Italy, Singapore and India — UICC Fellow trained under Professor Umberto Veronesi, Milan — Dr. Jem Kalathil was formerly Additional Professor of Surgical Oncology at the Regional Cancer Centre, Thiruvananthapuram, and Former Senior Consultant, Breast Unit, Royal Hospital, Muscat. Lead Principal Investigator on clinical trials.',
 };
 
 /**

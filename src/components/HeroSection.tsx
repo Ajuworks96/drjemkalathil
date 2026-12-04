@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { Button } from './Button';
 import { CLINICAL_DOCTOR_INFO } from '../constants/content';
 import { useSiteContent } from '../context/SiteContentContext';
@@ -51,7 +52,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onRequestSecondOpinion
               <div className="hero-doctor-title-line">
                 <span className="doctor-primary-name" itemProp="name">{siteSettings.doctorName || 'Dr. Jem Kalathil'}</span>
                 <span className="doctor-title-separator" aria-hidden="true">·</span>
-                <span className="doctor-credentials-badge">MS, FRCS (Edin)</span>
+                <span className="doctor-credentials-badge">MS, FRCS (Edin) · UICC Fellow</span>
               </div>
             </div>
 
@@ -60,8 +61,19 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onRequestSecondOpinion
               {/* SEO Lead Description Paragraph (Dynamic from WordPress) */}
               <p className="hero-lead-description" itemProp="description">
                 {homeContent.heroSubheadline ||
-                  'Three decades of specialised surgical oncology —Advanced breast cancer care focussing on conservation and oncoplasty, HIPEC and cytoreduction, and robotic precision surgery for colorectal and gynaecological cancers. Evidence-based second opinions for patients across Kerala, India, and the Gulf.'}
+                  'Three decades of specialised surgical oncology — oncoplastic breast surgery in Kochi for organ preservation, cytoreduction surgery in India and HIPEC for peritoneal surface malignancy in Kerala, and robotic precision surgery. Calm, evidence-based cancer second opinions in Kerala for patients across India and the Gulf.'}
               </p>
+
+              {/* Signed Clinical Memorandum Trust Callout */}
+              <Link to="/patient-journey#memorandum" className="hero-memorandum-callout">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="9" y1="13" x2="15" y2="13" />
+                  <line x1="9" y1="17" x2="13" y2="17" />
+                </svg>
+                <span>A formal clinical commitment to every patient — read the memorandum &rarr;</span>
+              </Link>
 
               {/* Action Buttons Row (Modeled after reference dual CTAs) */}
               <div className="hero-actions-group">
@@ -88,8 +100,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onRequestSecondOpinion
               {/* Trust Proof & Direct Desk Strip (NMC compliant - ratings removed) */}
               <div className="hero-social-proof-strip">
                 <div className="proof-text-block">
-                  <span className="proof-metric">30+ Years Dedicated Practice</span>
-                  <span className="proof-sub">Senior Surgical Oncologist · Comprehensive Cancer Care</span>
+                  <span className="proof-metric">30+ Years Experience · MS, FRCS (Edin) · UICC Fellow</span>
+                  <span className="proof-sub">Senior Surgical Oncologist · Trained in Milan, UK, Singapore &amp; India</span>
                 </div>
 
                 {/* Direct Desk Line */}
@@ -195,8 +207,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onRequestSecondOpinion
       <div className="container">
         <div className="hero-bottom-credentials hero-bottom-three-tiles">
           <div className="credential-item">
-            <span className="credential-value">30+</span>
-            <span className="credential-label">Years of Dedicated Surgical Oncology Practice</span>
+            <span className="credential-value">30+ Years Experience</span>
+            <span className="credential-label">FRCS (Edin) · UICC Fellow (Milan) · Surgical Oncology</span>
           </div>
           <div className="credential-item">
             <span className="credential-value">Breast · HIPEC · Robotic</span>

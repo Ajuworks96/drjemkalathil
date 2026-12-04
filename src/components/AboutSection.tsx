@@ -25,13 +25,13 @@ export const AboutSection: React.FC = () => {
           {/* Left Column: Authentic Editorial Portrait */}
           <div className="surgeon-portrait-frame">
             <img
-              src="/images/dr_jem_kalathil.jpg"
+              src="/images/dr_jem_kalathil_gold_tie.jpg"
               alt="Dr. Jem Kalathil, Senior Consultant and Head of Surgical Oncology"
               className="surgeon-editorial-image"
             />
             <div className="surgeon-portrait-caption">
               <span className="caption-gold-mark">▪</span>
-              <span className="caption-text">Dr. Jem Kalathil reviewing cross-sectional magnetic resonance scans</span>
+              <span className="caption-text">Dr. Jem Kalathil · UICC Fellow — trained under Professor Umberto Veronesi, Milan</span>
             </div>
           </div>
 

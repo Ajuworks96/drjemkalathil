@@ -43,7 +43,7 @@ const SOCIAL_FEED_ITEMS: SocialFeedCard[] = [
     title: 'Evidence-Based Cancer Education & Myth-Busting Reels',
     summary:
       'Short clinical briefings on early cancer signs, surgical margins, and second-opinion preparation.',
-    ctaLabel: 'Explore @dr.jemkalathil on Instagram',
+    ctaLabel: 'Follow my reels on Instagram',
   },
   {
     kind: 'youtube',
@@ -161,6 +161,7 @@ export const SocialMediaSpotlightSection: React.FC = () => {
 
   return (
     <section
+      id="social-reels"
       className="social-spotlight-section"
       aria-labelledby="social-spotlight-heading"
     >

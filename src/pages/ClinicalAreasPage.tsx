@@ -47,7 +47,7 @@ const SPECIALTY_SECTIONS: SpecialtySectionDef[] = [
     subtitle: 'ORGAN PRESERVATION & MICROSCOPIC MARGIN CONTROL',
     badgeLabel: 'BREAST ONCOLOGY',
     description:
-      'Advancing breast conservation through oncoplastic techniques that avoid mastectomy where clinically feasible, without compromising radical disease clearance. Integrating radio-guided surgery, sentinel lymph node biopsies, and aesthetic volume displacement.',
+      'Advancing oncoplastic breast surgery in Kochi through breast conservation techniques that avoid mastectomy where clinically feasible, without compromising radical disease clearance. Integrating radio-guided surgery, sentinel lymph node biopsies, and aesthetic volume displacement.',
     imageSrc: '/images/clinical_breast_consultation.jpg',
     imageCaptionBadge: 'ONCOPLASTIC SURGICAL CONSULTATION & MARGIN PLANNING',
     scenarios: [
@@ -130,7 +130,7 @@ const SPECIALTY_SECTIONS: SpecialtySectionDef[] = [
     subtitle: 'CURATIVE CYTOREDUCTION & HYPERTHERMIC INTRAPERITONEAL PERFUSION',
     badgeLabel: 'PERITONEAL ONCOLOGY',
     description:
-      'Pioneering aggressive multi-compartment peritonectomy combined with Hyperthermic Intraperitoneal Chemotherapy (41.5°C–42.5°C) for patients historically deemed inoperable due to peritoneal spread from colorectal, ovarian, or appendiceal origins.',
+      'A high-volume centre for cytoreduction surgery in India and HIPEC in India — performing aggressive multi-compartment peritonectomy combined with Hyperthermic Intraperitoneal Chemotherapy (41.5°C–42.5°C) for patients seeking specialist treatment for peritoneal surface malignancy in Kerala.',
     imageSrc: '/images/clinical_hipec_team.jpg',
     imageCaptionBadge: 'MULTIDISCIPLINARY CYTOREDUCTIVE & HIPEC SURGICAL TEAM',
     scenarios: [
@@ -572,7 +572,7 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
 
             <p className="subpage-lead">
               {clinicalAreasPage?.pageLead ||
-                'Thirty years of surgical oncology practice, refined through thousands of complex oncological cases, is brought to bear on every clinical decision — from the first biopsy to the final margin. The goal is not just tumour clearance. It is to restore life.'}
+                'Thirty years of surgical oncology practice, refined through thousands of complex cases, providing thorough cancer second opinions in Kerala — from first biopsy to final margin, preserving life and functional dignity.'}
             </p>
           </div>
 
@@ -644,7 +644,7 @@ export const ClinicalAreasPage: React.FC<ClinicalAreasPageProps> = ({ onRequestS
 
                   <p className="specialty-chapter-lead">
                     {spec.id === 'breast' && !clinicalAreasPage?.disciplines?.breast?.description
-                      ? 'Most surgical decisions in breast oncology are time-sensitive and irreversible. These are the clinical moments when subspecialty surgical oncology judgement matters most.'
+                      ? 'Most surgical decisions in oncoplastic breast surgery in Kochi are time-sensitive and irreversible. These are the clinical moments when subspecialty surgical oncology judgement matters most.'
                       : spec.description}
                   </p>
                 </div>

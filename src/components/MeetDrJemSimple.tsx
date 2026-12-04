@@ -27,7 +27,7 @@ export const MeetDrJemSimple: React.FC<MeetDrJemSimpleProps> = ({ onRequestSecon
           <div className="simple-doctor-portrait-wrap">
             <div className="simple-doctor-frame">
               <img
-                src="/images/dr_jem_kalathil.jpg"
+                src="/images/dr_jem_kalathil_black.jpg"
                 alt="Dr. Jem Kalathil, Senior Consultant Surgical Oncologist"
                 className="simple-doctor-image"
                 loading="lazy"

@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Button } from '../components/Button';
 import { useSiteContent } from '../context/SiteContentContext';
 import { submitContactToWordPress } from '../services/wordpress';
@@ -354,6 +355,24 @@ export const ContactPage: React.FC = () => {
                       </button>
                     </div>
 
+                    {/* What to Send: 3-Line Diagnostic Preparation Guidance */}
+                    <div className="what-to-send-box" aria-label="What documents to prepare">
+                      <div className="what-to-send-header">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                          <polyline points="14 2 14 8 20 8" />
+                          <line x1="9" y1="13" x2="15" y2="13" />
+                          <line x1="9" y1="17" x2="13" y2="17" />
+                        </svg>
+                        <span>WHAT TO SEND FOR CASE REVIEW</span>
+                      </div>
+                      <ul className="what-to-send-lines">
+                        <li><strong>Required Documents:</strong> Pathology &amp; biopsy reports (IHC markers), imaging CDs / scans (PET-CT, MRI, CT), and prior operative or discharge notes.</li>
+                        <li><strong>Accepted Formats:</strong> Upload PDF, JPG, PNG, HEIC, or DOCX via our <Link to="/upload-records" className="what-to-send-link">Records Portal</Link>, or paste Google Drive / WeTransfer links for 2 GB+ DICOM CDs.</li>
+                        <li><strong>Direct Triage:</strong> Share reports directly via WhatsApp on <strong>+91 949 771 2345</strong> quoting patient name and diagnosis.</li>
+                      </ul>
+                    </div>
+
                     <form onSubmit={handleSubmit} className="contact-enquiry-form">
                       <div className="form-group">
                         <label className="field-label" htmlFor="name">Patient / Contact Full Name *</label>
@@ -493,6 +512,72 @@ export const ContactPage: React.FC = () => {
                     </form>
                   </div>
                 )}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 3. Dedicated International & GCC Oncology Patients Section */}
+      <section id="international-patients" className="contact-international-section" aria-labelledby="international-gcc-heading">
+        <div className="editorial-container">
+          <div className="international-section-grid">
+            <div className="international-pathway-col">
+              <span className="editorial-gold-kicker">INTERNATIONAL &amp; GCC SECOND OPINIONS</span>
+              <h2 id="international-gcc-heading" className="international-section-title">
+                Remote Surgical Oncology Evaluation for Gulf &amp; Overseas Patients
+              </h2>
+              <p className="international-section-desc">
+                Patients from UAE, Oman, Saudi Arabia, Qatar, Kuwait, Bahrain, and worldwide can complete a structured <strong>cancer second opinion in Kerala</strong> remotely with Dr. Jem Kalathil before arranging travel. We also receive international referrals seeking specialized <strong>HIPEC India</strong> protocols, <strong>cytoreduction surgery India</strong> for <strong>peritoneal surface malignancy in Kerala</strong>, and <strong>oncoplastic breast surgery in Kochi</strong>.
+              </p>
+
+              <div className="international-steps-row">
+                <div className="intl-step-card">
+                  <span className="intl-step-num">01</span>
+                  <h3 className="intl-step-title">Remote Dossier Submission</h3>
+                  <p className="intl-step-text">Share biopsy pathology, CT/PET-MRI links, and operative summaries digitally within minutes—verified within 24 hours.</p>
+                </div>
+                <div className="intl-step-card">
+                  <span className="intl-step-num">02</span>
+                  <h3 className="intl-step-title">MDT Review &amp; Video Consultation</h3>
+                  <p className="intl-step-text">48-hour surgical &amp; tumor board scrutiny followed by an encrypted video dialogue with Dr. Jem Kalathil and your family.</p>
+                </div>
+                <div className="intl-step-card">
+                  <span className="intl-step-num">03</span>
+                  <h3 className="intl-step-title">Written Memorandum &amp; Kochi Triage</h3>
+                  <p className="intl-step-text">Receive a signed written clinical memorandum before booking flights, with airport pickup &amp; Arabic/English liaison if surgery in Kochi is indicated.</p>
+                </div>
+              </div>
+
+              <div className="international-action-row">
+                <Link to="/upload-records" className="intl-primary-btn">
+                  Upload Records for Remote Review &rarr;
+                </Link>
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="intl-whatsapp-btn"
+                >
+                  WhatsApp International Coordinator (+91 949 771 2345)
+                </a>
+              </div>
+            </div>
+
+            <div className="international-arabic-card" dir="rtl" lang="ar" aria-label="Arabic Patient Welcome and Guidance">
+              <span className="arabic-card-eyebrow">توجيهات المرضى من دول الخليج</span>
+              <h3 className="arabic-card-title">أهلاً بكم من دول الخليج والعالم</h3>
+              <p className="arabic-card-body">
+                نوفر في عيادة د. جيم كالاثيل (استشاري أول جراحة الأورام — كوتشي، كيرالا، الهند) خدمة الرأي الطبي الثاني عن بُعد قبل السفر لتقييم حالات أورام الثدي والقولون والصفاق (HIPEC) والأورام النسائية.
+              </p>
+              <p className="arabic-card-body">
+                يرجى إرسال تقارير الخزعة والأنسجة (Histopathology)، وصور الأشعة المقطعية أو الرنين المغناطيسي (CT / MRI / PET-CT)، وملاحظات العمليات السابقة عبر بوابة رفع الملفات أو مباشرة عبر واتساب المنسق الطبي للحصول على تقييم جراحي مكتوب وموقع وخطة واضحة قبل حجز تذاكر السفر.
+              </p>
+              <div className="arabic-contact-chip" dir="ltr">
+                <span>
+                  GCC Concierge &amp; Arabic Liaison · WhatsApp:{' '}
+                  <span className="intl-nowrap-phone">+91 949 771 2345</span>
+                </span>
               </div>
             </div>
           </div>

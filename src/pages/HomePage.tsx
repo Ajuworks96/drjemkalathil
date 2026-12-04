@@ -1,6 +1,7 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { HeroSection } from '../components/HeroSection';
 import { EditorialIntroSection } from '../components/EditorialIntroSection';
+import { SocialConnectBar } from '../components/SocialConnectBar';
 import { ClinicalChaptersSection } from '../components/ClinicalChaptersSection';
 import { EditorialBreathingTransition } from '../components/EditorialBreathingTransition';
 import { SecondOpinionMonumentSection } from '../components/SecondOpinionMonumentSection';
@@ -20,6 +21,10 @@ export interface HomePageProps {
 }
 
 export const HomePage: React.FC<HomePageProps> = ({ onRequestSecondOpinion }) => {
+  useEffect(() => {
+    document.title = 'Surgical Oncology & Cancer Second Opinion | Dr. Jem Kalathil';
+  }, []);
+
   return (
     <>
       {/* 00. LOCKED APPROVED HERO SECTION WITH DARK PALETTE & GROUNDED BASELINE */}
@@ -27,6 +32,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onRequestSecondOpinion }) =>
 
       {/* 01. EDITORIAL OPENING: WHEN THE DIAGNOSIS IS COMPLEX, CLARITY MATTERS */}
       <EditorialIntroSection />
+
+      {/* 01B. OFFICIAL SOCIAL CHANNELS & HANDLES (VISIBLE BEFORE CLINICAL AREAS) */}
+      <SocialConnectBar />
 
       {/* 02. THREE LARGE INTERACTIVE CLINICAL CHAPTERS */}
       <ClinicalChaptersSection onRequestSecondOpinion={onRequestSecondOpinion} />

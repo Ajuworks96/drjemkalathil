@@ -169,12 +169,21 @@ export const ArticlesPage: React.FC<ArticlesPageProps> = ({ onRequestSecondOpini
                 <article className="featured-article-spotlight">
                   <div className="featured-media-col">
                     <Link to={`/articles/${featuredPost.slug}`} className="featured-img-anchor">
-                      <img
-                        src={featuredPost.featuredImage || '/images/clinical_breast_consultation.jpg'}
-                        alt={featuredPost.title}
-                        className="featured-post-img"
-                        loading="eager"
-                      />
+                      {featuredPost.featuredImage ? (
+                        <img
+                          src={featuredPost.featuredImage}
+                          alt={featuredPost.title}
+                          className="featured-post-img"
+                          loading="eager"
+                        />
+                      ) : (
+                        <div className="article-typo-cover article-typo-cover-featured">
+                          <img src="/images/hc_monogram_dark.png" alt="" className="typo-cover-monogram" aria-hidden="true" />
+                          <span className="typo-cover-kicker">{featuredPost.categoryName}</span>
+                          <span className="typo-cover-heading">{featuredPost.title}</span>
+                          <span className="typo-cover-sub">Dr. Jem Kalathil · Clinical Oncology Brief</span>
+                        </div>
+                      )}
                       <div className="featured-overlay-sheen" />
                       <span className="featured-spotlight-badge">
                         ★ FEATURED CLINICAL PERSPECTIVE
@@ -202,11 +211,7 @@ export const ArticlesPage: React.FC<ArticlesPageProps> = ({ onRequestSecondOpini
 
                     <div className="featured-footer-row">
                       <div className="featured-author-box">
-                        <img
-                          src="/images/dr_jem_kalathil.jpg"
-                          alt="Dr. Jem Kalathil"
-                          className="author-avatar-circle"
-                        />
+                        <span className="author-monogram-avatar" aria-hidden="true">JK</span>
                         <div className="author-meta-copy">
                           <span className="author-name-tag">{featuredPost.authorName}</span>
                           <span className="author-title-tag">MS, FRCS (Edin) · Surgical Oncologist</span>
@@ -228,12 +233,19 @@ export const ArticlesPage: React.FC<ArticlesPageProps> = ({ onRequestSecondOpini
                     {/* Media Thumbnail */}
                     <div className="article-card-media-wrapper">
                       <Link to={`/articles/${post.slug}`} className="card-img-anchor">
-                        <img
-                          src={post.featuredImage || '/images/clinical_breast_consultation.jpg'}
-                          alt={post.title}
-                          className="article-card-thumb"
-                          loading="lazy"
-                        />
+                        {post.featuredImage ? (
+                          <img
+                            src={post.featuredImage}
+                            alt={post.title}
+                            className="article-card-thumb"
+                            loading="lazy"
+                          />
+                        ) : (
+                          <div className="article-typo-cover">
+                            <span className="typo-cover-kicker">{post.categoryName}</span>
+                            <span className="typo-cover-heading">{post.title}</span>
+                          </div>
+                        )}
                         <div className="card-thumb-gradient" />
                         <span className="article-category-badge">{post.categoryName}</span>
                       </Link>

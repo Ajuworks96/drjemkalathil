@@ -105,9 +105,7 @@ export const ClinicalChaptersSection: React.FC<ClinicalChaptersSectionProps> = (
               <div className="chapter-gold-hairline" aria-hidden="true" />
 
               <p className="chapter-narrative">
-                For patients diagnosed with advanced peritoneal dissemination who have been told that further surgical
-                intervention is impossible, complete cytoreductive surgery combined with hyperthermic intraperitoneal
-                chemotherapy (HIPEC) offers a clinically verified pathway toward disease clearance and prolonged survival.
+                For patients diagnosed with advanced peritoneal surface malignancy in Kerala or elsewhere who have been told that further surgical intervention is impossible, complete cytoreduction surgery in India combined with HIPEC offers a clinically verified pathway toward disease clearance and prolonged survival.
               </p>
 
               <div className="chapter-action-row">
@@ -142,8 +140,8 @@ export const ClinicalChaptersSection: React.FC<ClinicalChaptersSectionProps> = (
             <div className="ch2-media-col">
               <div className="ch2-image-stage">
                 <img
-                  src="/images/clinical_breast_consultation.jpg"
-                  alt="Senior surgical oncologist consulting warmly with breast oncology patient and family on organ-preserving care"
+                  src="/images/clinical_general_sarcoma_team.jpg"
+                  alt="Senior surgical oncology specialist planning oncoplastic breast surgery and robotic organ preservation"
                   className="ch2-image"
                   loading="lazy"
                 />
@@ -175,9 +173,7 @@ export const ClinicalChaptersSection: React.FC<ClinicalChaptersSectionProps> = (
               </div>
 
               <p className="chapter-narrative">
-                Surgical precision is not only about removing disease — it is about preserving what matters. Robotic platforms,
-                radio-guided occult lesion localisation, and sentinel node techniques allow complete oncological clearance
-                without disproportionate tissue loss or functional compromise.
+                Surgical precision is not only about removing disease — it is about preserving what matters. Robotic platforms, radio-guided occult lesion localisation, sentinel node techniques, and oncoplastic breast surgery in Kochi allow complete oncological clearance without disproportionate tissue loss or functional compromise.
               </p>
 
               <div className="chapter-action-row">

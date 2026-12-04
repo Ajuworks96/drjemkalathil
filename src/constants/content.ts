@@ -8,7 +8,7 @@ export const CLINICAL_DOCTOR_INFO = {
   location: 'Cheranallur, Kochi, Kerala 682027, India',
   experienceYears: '30+',
   fellowships: [
-    'UICC Fellowship in Milan under Professor Umberto Veronesi',
+    'UICC Fellow — trained under Professor Umberto Veronesi, Milan',
     'Former Additional Professor of Surgical Oncology, Regional Cancer Centre (RCC), Thiruvananthapuram',
     'Former Senior Consultant, Breast Unit, Royal Hospital, Muscat, Oman',
     'Advanced Surgical Oncology Training & Observerships in United Kingdom, Italy & Singapore',
@@ -52,7 +52,7 @@ export const SIMPLE_CLINICAL_AREAS = [
     domainId: 'peritoneal-hipec',
     specialties: ['Peritoneal Surface Malignancies & HIPEC', 'Cytoreductive Surgery', 'Sugarbaker PCI Staging'],
     description: 'For patients who have been told that surgical options may be limited or exhausted.',
-    imageSrc: '/images/when_hope_seems_lost.jpg',
+    imageSrc: '',
     imageAlt: 'Compassionate clinical consultation for complex and advanced peritoneal oncological cases',
   },
   {
@@ -61,7 +61,7 @@ export const SIMPLE_CLINICAL_AREAS = [
     domainId: 'breast-oncology',
     specialties: ['Breast Cancer Surgery, Oncoplasty & Reconstruction', 'Radio-Guided Surgery', 'Organ Preservation'],
     description: 'Surgical precision that preserves tissue, aesthetics, and long-term peace of mind.',
-    imageSrc: '/images/clinical_breast_consultation.jpg',
+    imageSrc: '',
     imageAlt: 'Oncoplastic breast surgery margin planning and diagnostic review',
   },
   {
@@ -70,7 +70,7 @@ export const SIMPLE_CLINICAL_AREAS = [
     domainId: 'sarcoma-soft-tissue',
     specialties: ['Robotic Surgical Oncology', 'Complex Compartmental Resection', 'Sphincter Preservation'],
     description: 'Advanced robotic instrumentation for deep anatomical access with minimal trauma.',
-    imageSrc: '/images/robotic_oncology_frontier.jpg',
+    imageSrc: '',
     imageAlt: 'Robotic oncology surgical suite performing complex resection',
   },
 ];
@@ -93,7 +93,7 @@ export const CLINICAL_AREAS: ClinicalAreaDetailedItem[] = [
     subtitle: 'TISSUE PRESERVATION & MARGIN CONTROL',
     description:
       'Advancing breast conservation through oncoplastic techniques that avoid mastectomy where clinically feasible, without compromising radical disease clearance. Integrating radio-guided surgery, sentinel lymph node biopsies, and aesthetic volume displacement.',
-    imageSrc: '/images/clinical_breast_consultation.jpg',
+    imageSrc: '',
     procedures: [
       'Organ-Preserving Oncoplasty with Advanced Reconstructive Techniques',
       'Radio-Guided Surgery (ROLL, SNOLL & Dual-Tracer Sentinel Node Biopsy)',
@@ -109,7 +109,7 @@ export const CLINICAL_AREAS: ClinicalAreaDetailedItem[] = [
     subtitle: 'CURATIVE PERITONEAL CLEARANCE',
     description:
       'Pioneering aggressive multi-compartment peritonectomy combined with Hyperthermic Intraperitoneal Chemotherapy (41.5°C–42.5°C) for patients historically deemed inoperable due to peritoneal spread from colorectal, ovarian, or appendiceal origins.',
-    imageSrc: '/images/when_hope_seems_lost.jpg',
+    imageSrc: '',
     procedures: [
       'Sugarbaker Peritoneal Cancer Index (PCI) Staging',
       'Complete Multi-Compartment Peritonectomy (CC-0 / CC-1)',
@@ -125,7 +125,7 @@ export const CLINICAL_AREAS: ClinicalAreaDetailedItem[] = [
     subtitle: 'ROBOTIC DEXTERITY & ACCELERATED HEALING',
     description:
       'Deploying advanced daVinci robotic technology and 3D high-definition visualization for complex deep pelvis, retroperitoneal, and gastrointestinal resections—sparing critical nerves and blood vessels with minimal trauma.',
-    imageSrc: '/images/robotic_oncology_frontier.jpg',
+    imageSrc: '',
     procedures: [
       'Robotic Low Anterior Resection & Sphincter Sparing',
       'Minimally Invasive Esophagectomy & Gastrectomy',
@@ -168,7 +168,7 @@ export const EDITORIAL_CHAPTERS: EditorialChapterData[] = [
       'Pseudomyxoma Peritonei & Ovarian Surface Malignancies',
     ],
     clinicalFocus: 'Curative Cytoreduction & Organ Clearance',
-    imageSrc: '/images/when_hope_seems_lost.jpg',
+    imageSrc: '',
     imageAlt: 'Compassionate clinical consultation and treatment planning for cytoreductive peritonectomy and heated intraperitoneal chemotherapy',
     domainId: 'peritoneal-hipec',
     specNotes: [
@@ -192,7 +192,7 @@ export const EDITORIAL_CHAPTERS: EditorialChapterData[] = [
       'Immediate Autologous & Implant-Based Breast Reconstruction',
     ],
     clinicalFocus: 'Complete Clear Margins with Enduring Anatomical Dignity',
-    imageSrc: '/images/clinical_breast_consultation.jpg',
+    imageSrc: '',
     imageAlt: 'Histopathological margin analysis and targeted cross-sectional breast surgical planning',
     domainId: 'breast-oncology',
     specNotes: [
@@ -216,7 +216,7 @@ export const EDITORIAL_CHAPTERS: EditorialChapterData[] = [
       'Sphincter-Preserving Low Rectal & Upper GI Excision',
     ],
     clinicalFocus: 'Minimal Physiological Trauma with Maximum Oncological Radicular Clearance',
-    imageSrc: '/images/robotic_oncology_frontier.jpg',
+    imageSrc: '',
     imageAlt: 'daVinci robotic oncology console suite performing high-precision cancer resection',
     domainId: 'sarcoma-soft-tissue',
     specNotes: [
@@ -248,7 +248,7 @@ export const CLINICAL_PILLARS: ClinicalPillarData[] = [
       'Appropriate for early and locally advanced breast cancer (invasive ductal/lobular, DCIS), patients previously advised total mastectomy who wish to explore conservative alternatives, and cases requiring secondary symmetry correction.',
     primaryGoal:
       'Curative oncological clearance with enduring anatomical integrity and psychological well-being.',
-    imageSrc: '/images/clinical_breast_consultation.jpg',
+    imageSrc: '',
     imageAlt: 'Surgical oncologist consulting with breast oncology patient and family on imaging and margins',
   },
   {
@@ -270,7 +270,7 @@ export const CLINICAL_PILLARS: ClinicalPillarData[] = [
       'Patients with pseudomyxoma peritonei, appendiceal adenocarcinomas, recurrent or advanced epithelial ovarian cancers, and strictly localized colorectal peritoneal metastases with low to moderate PCI scores.',
     primaryGoal:
       'Achieving CC-0/CC-1 complete cytoreduction to transform previously terminal diagnoses into durable long-term disease control.',
-    imageSrc: '/images/clinical_hipec_team.jpg',
+    imageSrc: '',
     imageAlt: 'Surgical oncology team collaborating in cytoreductive peritonectomy theatre',
   },
   {
@@ -292,7 +292,7 @@ export const CLINICAL_PILLARS: ClinicalPillarData[] = [
       'Primary or recurrent retroperitoneal sarcomas, trunk and limb soft tissue sarcomas, and gastrointestinal stromal tumors (GIST).',
     primaryGoal:
       'Negative microscopic margins (R0 resection) with maximum functional limb and neurological preservation.',
-    imageSrc: '/images/dr_jem_kalathil.jpg',
+    imageSrc: '',
     imageAlt: 'Dr. Jem Kalathil reviewing cross-sectional magnetic resonance scans for complex sarcoma resection',
   },
   {
@@ -314,7 +314,7 @@ export const CLINICAL_PILLARS: ClinicalPillarData[] = [
       'Patients with gastric carcinoma, colorectal malignancies, and locally advanced pelvic masses.',
     primaryGoal:
       'Total oncological margin clearance coupled with sphincter and functional gastrointestinal continuity.',
-    imageSrc: '/images/clinical_kochi_welcome_desk.jpg',
+    imageSrc: '',
     imageAlt: 'Clinical coordination team welcoming oncology patients in Kochi overlooking Kerala backwaters',
   },
 ];

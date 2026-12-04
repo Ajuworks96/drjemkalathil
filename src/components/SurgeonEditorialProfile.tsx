@@ -76,9 +76,12 @@ export const SurgeonEditorialProfile: React.FC<SurgeonEditorialProfileProps> = (
             <div className="surgeon-identity-meta">
               <h3 className="surgeon-full-name">{siteSettings.doctorName} · {siteSettings.doctorCredentials}</h3>
               <p className="surgeon-clinical-role">
-                Surgical Oncologist<br />
+                Surgical Oncologist · UICC Fellow<br />
                 <span className="surgeon-inst-sub">Aster Medcity, Kochi</span>
               </p>
+              <div className="surgeon-fellowship-pill">
+                <span>Indo-Italian Fellowship · UICC Fellow — trained under Professor Umberto Veronesi, Milan</span>
+              </div>
             </div>
 
             {/* Narrative & Concise Credentials */}
@@ -88,13 +91,13 @@ export const SurgeonEditorialProfile: React.FC<SurgeonEditorialProfileProps> = (
               </p>
 
               <p className="surgeon-lead-prose" style={{ marginTop: '14px' }}>
-                His practice is focused on three areas: oncoplastic breast cancer surgery and reconstruction, sentinel node biopsy and radio-guided localisation of non-palpable lesions; cytoreductive surgery with HIPEC for peritoneal surface malignancies; and robotic and complex surgery for gastrointestinal and gynaecological cancers, and extremity and retroperitoneal sarcomas.
+                His practice centres on three pillars: oncoplastic breast surgery in Kochi prioritizing organ preservation and reconstruction; cytoreduction surgery in India combined with HIPEC for peritoneal surface malignancy in Kerala; and robotic precision surgery for gastrointestinal, gynaecological, and sarcoma cases.
               </p>
 
               <div className="surgeon-concise-credentials">
                 <div className="cred-bullet-item">
                   <span className="cred-bullet-marker" aria-hidden="true">—</span>
-                  <span className="cred-bullet-text">UICC Fellowship in Milan under Professor Umberto Veronesi</span>
+                  <span className="cred-bullet-text">UICC Fellow — trained under Professor Umberto Veronesi, Milan</span>
                 </div>
                 <div className="cred-bullet-item">
                   <span className="cred-bullet-marker" aria-hidden="true">—</span>
